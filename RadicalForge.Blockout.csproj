@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{F8A596E7-1FD1-619C-C865-ABC8D296CCD5}</ProjectGuid>
+    <ProjectGuid>{31C41221-1820-B129-2F00-88E47F45CE38}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>RadicalForge.Blockout</AssemblyName>

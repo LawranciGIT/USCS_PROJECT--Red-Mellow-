@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{1B8791F5-B90B-A4E7-444A-AB18915F78BC}</ProjectGuid>
+    <ProjectGuid>{AA7421F8-50B9-51C5-D65F-8F95A652AA1E}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>RadicalForge.Blockout.Editor</AssemblyName>
@@ -1011,7 +1011,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="RadicalForge.Blockout.csproj">
-      <Project>{F8A596E7-1FD1-619C-C865-ABC8D296CCD5}</Project>
+      <Project>{31C41221-1820-B129-2F00-88E47F45CE38}</Project>
       <Name>RadicalForge.Blockout</Name>
     </ProjectReference>
   </ItemGroup>

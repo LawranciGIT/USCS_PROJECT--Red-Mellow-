@@ -11,13 +11,13 @@ C:\Program Files\Unity\Hub\Editor\2022.3.22f1\Editor\Unity.exe
 -name
 AssetImportWorker1
 -projectPath
-C:/Users/lorenzzo.accioly_usc/USCS_PROJECT
+C:/Users/rafael.augusto_uscso/Documents/USCS_PROJECT--Red-Mellow-
 -logFile
 Logs/AssetImportWorker1.log
 -srvPort
-58644
-Successfully changed project path to: C:/Users/lorenzzo.accioly_usc/USCS_PROJECT
-C:/Users/lorenzzo.accioly_usc/USCS_PROJECT
+62457
+Successfully changed project path to: C:/Users/rafael.augusto_uscso/Documents/USCS_PROJECT--Red-Mellow-
+C:/Users/rafael.augusto_uscso/Documents/USCS_PROJECT--Red-Mellow-
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-bucket-allocator-granularity=16"
     "memorysetup-bucket-allocator-bucket-count=8"
@@ -49,16 +49,16 @@ C:/Users/lorenzzo.accioly_usc/USCS_PROJECT
     "memorysetup-temp-allocator-size-cloud-worker=32768"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [21888] Host "[IP] 10.200.50.34 [Port] 0 [Flags] 2 [Guid] 1284382446 [EditorId] 1284382446 [Version] 1048832 [Id] WindowsEditor(7,LAB-B1-19) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+Player connection [1988] Host "[IP] 10.200.50.36 [Port] 0 [Flags] 2 [Guid] 522784549 [EditorId] 522784549 [Version] 1048832 [Id] WindowsEditor(7,LAB-B1-18) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
 
-Player connection [21888] Host "[IP] 10.200.50.34 [Port] 0 [Flags] 2 [Guid] 1284382446 [EditorId] 1284382446 [Version] 1048832 [Id] WindowsEditor(7,LAB-B1-19) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [1988] Host "[IP] 10.200.50.36 [Port] 0 [Flags] 2 [Guid] 522784549 [EditorId] 522784549 [Version] 1048832 [Id] WindowsEditor(7,LAB-B1-18) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
 
 [Physics::Module] Initialized MultithreadedJobDispatcher with 15 workers.
-Refreshing native plugins compatible for Editor in 17.95 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 16.54 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2022.3.22f1 (887be4894c44)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/lorenzzo.accioly_usc/USCS_PROJECT/Assets
+[Subsystems] Discovering subsystems at path C:/Users/rafael.augusto_uscso/Documents/USCS_PROJECT--Red-Mellow-/Assets
 GfxDevice: creating device client; threaded=0; jobified=0
 Direct3D:
     Version:  Direct3D 11.0 [level 11.1]
@@ -70,46 +70,46 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56904
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56244
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.013644 seconds.
-- Loaded All Assemblies, in  0.388 seconds
+Registered in 0.022920 seconds.
+- Loaded All Assemblies, in  0.379 seconds
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.276 seconds
-Domain Reload Profiling: 660ms
-	BeginReloadAssembly (129ms)
+- Finished resetting the current domain, in  0.262 seconds
+Domain Reload Profiling: 636ms
+	BeginReloadAssembly (122ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
 	RebuildCommonClasses (33ms)
-	RebuildNativeTypeToScriptingClass (9ms)
-	initialDomainReloadingComplete (77ms)
-	LoadAllAssembliesAndSetupDomain (135ms)
-		LoadAssemblies (124ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (79ms)
+	LoadAllAssembliesAndSetupDomain (131ms)
+		LoadAssemblies (118ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (132ms)
-			TypeCache.Refresh (131ms)
-				TypeCache.ScanAssembly (115ms)
+		AnalyzeDomain (128ms)
+			TypeCache.Refresh (127ms)
+				TypeCache.ScanAssembly (113ms)
 			ScanForSourceGeneratedMonoScriptInfo (0ms)
 			ResolveRequiredComponents (1ms)
-	FinalizeReload (277ms)
+	FinalizeReload (262ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (216ms)
+		SetupLoadedEditorAssemblies (209ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (17ms)
+			InitializePlatformSupportModulesInManaged (12ms)
 			SetLoadedEditorAssemblies (5ms)
 			RefreshPlugins (0ms)
 			BeforeProcessingInitializeOnLoad (2ms)
-			ProcessInitializeOnLoadAttributes (145ms)
-			ProcessInitializeOnLoadMethodAttributes (47ms)
+			ProcessInitializeOnLoadAttributes (144ms)
+			ProcessInitializeOnLoadMethodAttributes (46ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -117,52 +117,52 @@ Domain Reload Profiling: 660ms
 ========================================================================
 Worker process is ready to serve import requests
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.961 seconds
-Refreshing native plugins compatible for Editor in 9.82 ms, found 4 plugins.
+- Loaded All Assemblies, in  0.802 seconds
+Refreshing native plugins compatible for Editor in 7.29 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.658 seconds
-Domain Reload Profiling: 1610ms
-	BeginReloadAssembly (215ms)
+- Finished resetting the current domain, in  0.546 seconds
+Domain Reload Profiling: 1339ms
+	BeginReloadAssembly (181ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (7ms)
+		DisableScriptedObjects (4ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (29ms)
-	RebuildCommonClasses (38ms)
-	RebuildNativeTypeToScriptingClass (14ms)
-	initialDomainReloadingComplete (68ms)
-	LoadAllAssembliesAndSetupDomain (617ms)
-		LoadAssemblies (516ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (54ms)
+	LoadAllAssembliesAndSetupDomain (519ms)
+		LoadAssemblies (452ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (232ms)
-			TypeCache.Refresh (210ms)
-				TypeCache.ScanAssembly (195ms)
-			ScanForSourceGeneratedMonoScriptInfo (15ms)
-			ResolveRequiredComponents (7ms)
-	FinalizeReload (659ms)
+		AnalyzeDomain (184ms)
+			TypeCache.Refresh (163ms)
+				TypeCache.ScanAssembly (145ms)
+			ScanForSourceGeneratedMonoScriptInfo (16ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (546ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (510ms)
+		SetupLoadedEditorAssemblies (410ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (15ms)
+			InitializePlatformSupportModulesInManaged (10ms)
 			SetLoadedEditorAssemblies (4ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (100ms)
-			ProcessInitializeOnLoadAttributes (354ms)
-			ProcessInitializeOnLoadMethodAttributes (19ms)
-			AfterProcessingInitializeOnLoad (17ms)
+			BeforeProcessingInitializeOnLoad (72ms)
+			ProcessInitializeOnLoadAttributes (292ms)
+			ProcessInitializeOnLoadMethodAttributes (17ms)
+			AfterProcessingInitializeOnLoad (15ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (9ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
-Refreshing native plugins compatible for Editor in 14.33 ms, found 4 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
+Refreshing native plugins compatible for Editor in 7.39 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 3586 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 43 unused Assets / (61.8 KB). Loaded Objects now: 4055.
-Memory consumption went from 149.2 MB to 149.1 MB.
-Total: 5.524400 ms (FindLiveObjects: 0.568000 ms CreateObjectMapping: 0.235500 ms MarkObjects: 4.562100 ms  DeleteObjects: 0.157400 ms)
+Unloading 43 unused Assets / (61.4 KB). Loaded Objects now: 4055.
+Memory consumption went from 149.1 MB to 149.0 MB.
+Total: 3.188200 ms (FindLiveObjects: 0.302200 ms CreateObjectMapping: 0.098700 ms MarkObjects: 2.647100 ms  DeleteObjects: 0.139200 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
@@ -177,8 +177,1219 @@ AssetImportParameters requested are different than current active one (requested
   custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
   custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
   custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
-TcpMessagingSession - receive error: operation aborted. errorcode: 995, details: A operação de E/S foi anulada devido a uma saída de thread ou a uma requisição de aplicativo.
-AssetImportWorker is now disconnected from the server
-Process exiting
-Exiting without the bug reporter. Application will terminate with return code 0
+========================================================================
+Received Import Request.
+  Time since last request: 10267.038314 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T4_1x5x1.prefab
+  artifactKey: Guid(4e332e15e61a40c4a949f7044a4a709e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T4_1x5x1.prefab using Guid(4e332e15e61a40c4a949f7044a4a709e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '25b1aa15a59893d90fa6e4688cf1e4b2') in 0.115809 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks_Bent/Block_Bend_Alt2_1x2x1.prefab
+  artifactKey: Guid(cb9fd86fe76a4454aa266fa3e209473a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks_Bent/Block_Bend_Alt2_1x2x1.prefab using Guid(cb9fd86fe76a4454aa266fa3e209473a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b1aa05751ed6c3ffe74024753193e18d') in 0.020508 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Blockout/Prefabs/Dynamic/Pallet_Closed.prefab
+  artifactKey: Guid(4156cbba0bca59d47ac859baf0e3502d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Dynamic/Pallet_Closed.prefab using Guid(4156cbba0bca59d47ac859baf0e3502d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1503074d09475f1d6d1dc56cdc3cd1ca') in 0.221539 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_Slope_1x1x1.prefab
+  artifactKey: Guid(540391c6168df5b408eadb1aaa3fabef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_Slope_1x1x1.prefab using Guid(540391c6168df5b408eadb1aaa3fabef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0ba7fb64fb0b4d5f436ea8c90eae7587') in 0.018277 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_Corner_T2_1x025x1.prefab
+  artifactKey: Guid(970a679ae7b30d549be085fad5e06158) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_Corner_T2_1x025x1.prefab using Guid(970a679ae7b30d549be085fad5e06158) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5d886f45fe29a6758cc66fe135fbc204') in 0.020224 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Corner Inner/Block_Inner_Corner_T3_1x1x1.prefab
+  artifactKey: Guid(db41ccfb0398ae84bb3ac2eccc2f9e53) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Corner Inner/Block_Inner_Corner_T3_1x1x1.prefab using Guid(db41ccfb0398ae84bb3ac2eccc2f9e53) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5c781fd055cbb762e96ac8e55789b404') in 0.019610 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Alt/Block_Wall_Inner_Circle_05x3x3.prefab
+  artifactKey: Guid(ec1d3f3ab648fd84f83fd3fc84fea063) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Alt/Block_Wall_Inner_Circle_05x3x3.prefab using Guid(ec1d3f3ab648fd84f83fd3fc84fea063) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f53268ee74ae2ba0706606a3860134c3') in 0.018413 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Walls bent/Block_Bend_05x1x3.prefab
+  artifactKey: Guid(7c732d7cc225f8349898a851dd85e89c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Walls bent/Block_Bend_05x1x3.prefab using Guid(7c732d7cc225f8349898a851dd85e89c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5e9948176cb01fe72fc4e758e0029489') in 0.020199 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Wall_Pillar_Cap_T2_1x1x1.prefab
+  artifactKey: Guid(2dc24f2735460724c82b54d4c91f609f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Wall_Pillar_Cap_T2_1x1x1.prefab using Guid(2dc24f2735460724c82b54d4c91f609f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0306620dd7e5a2a3cb5d21201f87b055') in 0.018714 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Walls bent/Block_Bend_05x1x2.prefab
+  artifactKey: Guid(8526f0400d37f7045a470cfb91f0218a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Walls bent/Block_Bend_05x1x2.prefab using Guid(8526f0400d37f7045a470cfb91f0218a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f73a6abfd6e9068b10189b24b96b9e0d') in 0.018717 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Blockout/Prefabs/Dynamic/Wall_Box_With_Swing_Door_1.prefab
+  artifactKey: Guid(602a2ebc219966b4aa63c71f00fb29a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Dynamic/Wall_Box_With_Swing_Door_1.prefab using Guid(602a2ebc219966b4aa63c71f00fb29a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd104bec4737c7b3194e7880a0fafffab') in 0.019982 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Walls bent/Block_Bend_05x3x3.prefab
+  artifactKey: Guid(09136a76eb3d2a240a4c97ebb0110ea2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Walls bent/Block_Bend_05x3x3.prefab using Guid(09136a76eb3d2a240a4c97ebb0110ea2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ed3d9d4d7627b24feeec1fcea1bb5537') in 0.019786 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Cracked_3x-025x1.prefab
+  artifactKey: Guid(811a992e5930cba41963a56098be1215) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Cracked_3x-025x1.prefab using Guid(811a992e5930cba41963a56098be1215) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f911b318aaa4c9b48792d584ffe038af') in 0.020483 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Corner_Cap_T3_1x1x1.prefab
+  artifactKey: Guid(0f46885d266e27c44808b4470afd1d89) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Corner_Cap_T3_1x1x1.prefab using Guid(0f46885d266e27c44808b4470afd1d89) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'babcfa6982d3599780d3b783ce702b6f') in 0.021222 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_1x05x3.prefab
+  artifactKey: Guid(d5fd2001c8f6f2a46b0424f347b2056b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_1x05x3.prefab using Guid(d5fd2001c8f6f2a46b0424f347b2056b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f68243a64644667805f9677335daae7f') in 0.018895 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_Slope_1x4x1.prefab
+  artifactKey: Guid(913edc100ec3cc34eb373e31ade0d72c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_Slope_1x4x1.prefab using Guid(913edc100ec3cc34eb373e31ade0d72c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9cb7bf0af53916d110489e3e15931a09') in 0.022097 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_1x5x3.prefab
+  artifactKey: Guid(15ceadab9f2869a4889ac734782631b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_1x5x3.prefab using Guid(15ceadab9f2869a4889ac734782631b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7ffb69a5c72dd8f03d87ca528febb0ba') in 0.017393 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Hole_1x-025x3.prefab
+  artifactKey: Guid(3b5154b27bfcf8541a96e870281476bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Hole_1x-025x3.prefab using Guid(3b5154b27bfcf8541a96e870281476bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7612f71015a261ba4d6c702b31131386') in 0.018640 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Cracked_T2_1x-025x1.prefab
+  artifactKey: Guid(dd968f4bec6b41b41aaf85fa801324c3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Cracked_T2_1x-025x1.prefab using Guid(dd968f4bec6b41b41aaf85fa801324c3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '17520a7ea3ffe1a1e4002f84275a8372') in 0.018979 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Hole_4x-025x3.prefab
+  artifactKey: Guid(6675ed1c9d619b04d8264d04b7a6895c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Hole_4x-025x3.prefab using Guid(6675ed1c9d619b04d8264d04b7a6895c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cc160f6a2963c73448cb983cd3c92526') in 0.020034 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Cracked_T5_1x-025x1.prefab
+  artifactKey: Guid(549b44dbfe899964fab93dee472106b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Cracked_T5_1x-025x1.prefab using Guid(549b44dbfe899964fab93dee472106b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3642b08fadced1f19ec1c182d54c7730') in 0.020073 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_1x4x4.prefab
+  artifactKey: Guid(21c79f3defe3ff74b948a82a25f3d6a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_1x4x4.prefab using Guid(21c79f3defe3ff74b948a82a25f3d6a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fed3d1ba6553d5f7c990c16e866505ef') in 0.022668 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Pillars/Block_Pillar_T1_1x1x1.prefab
+  artifactKey: Guid(6b45c7b80357f5940bc791aed41da504) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Pillars/Block_Pillar_T1_1x1x1.prefab using Guid(6b45c7b80357f5940bc791aed41da504) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '88c3ccef4e6e89da20b12e80498842f2') in 0.019615 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Blockout/Prefabs/Dynamic/Fence_Basic_2.prefab
+  artifactKey: Guid(db288080722fee04996e1510eb852ae3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Dynamic/Fence_Basic_2.prefab using Guid(db288080722fee04996e1510eb852ae3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8d239ee063edddfa806074386aea9caf') in 0.019004 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Blockout/Prefabs/Dynamic/Tire_1.prefab
+  artifactKey: Guid(06c321a703a138e44b064bf827e78c52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Dynamic/Tire_1.prefab using Guid(06c321a703a138e44b064bf827e78c52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '829e09f9392f1d97d39fd84f41807e98') in 0.020502 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Corner_T1_1x1x004.prefab
+  artifactKey: Guid(f6e0742a86fbfff46a2a9804feb9b0a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Corner_T1_1x1x004.prefab using Guid(f6e0742a86fbfff46a2a9804feb9b0a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3d8262da83bfb4babfbf90a3838eca6e') in 0.023186 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Blockout/Prefabs/Dynamic/Wires_Haging_Large_5.prefab
+  artifactKey: Guid(dd51964dad7752e4989780b12fbc43cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Dynamic/Wires_Haging_Large_5.prefab using Guid(dd51964dad7752e4989780b12fbc43cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '35f1b4f4abf98cdde3b8263a311d99f8') in 0.020225 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Blockout/Prefabs/Dynamic/Fence_Basic_1.prefab
+  artifactKey: Guid(bc23d85d9b1ce1a4d96c6a0450c1a504) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Dynamic/Fence_Basic_1.prefab using Guid(bc23d85d9b1ce1a4d96c6a0450c1a504) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '33c5c9430dcc9efb8f3889e9c380eacf') in 0.019112 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floor_Angle_Double_3x-025x4.prefab
+  artifactKey: Guid(dfd4a3c1b92b3334cb4a856668583840) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floor_Angle_Double_3x-025x4.prefab using Guid(dfd4a3c1b92b3334cb4a856668583840) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ec7919ab8cbeed79516d133ff946baa3') in 0.018622 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Cracked_T1_1x-025x1.prefab
+  artifactKey: Guid(8d8d3366e6fd5bd47b514ab29afbdc51) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Cracked_T1_1x-025x1.prefab using Guid(8d8d3366e6fd5bd47b514ab29afbdc51) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a6320962f3c89e4616338baa290c280c') in 0.020084 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_4x05x05.prefab
+  artifactKey: Guid(4b394403587604341917aa6b84c40faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_4x05x05.prefab using Guid(4b394403587604341917aa6b84c40faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5189e69588f1b2dfcb9e17edd0c67b9a') in 0.018188 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Corner Inner/Block_Inner_Corner_T2_1x5x1.prefab
+  artifactKey: Guid(f11afaeea897c8c458f2070594563144) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Corner Inner/Block_Inner_Corner_T2_1x5x1.prefab using Guid(f11afaeea897c8c458f2070594563144) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ac99e3a662eddee753e5eee459092ec3') in 0.018967 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_1x5x2.prefab
+  artifactKey: Guid(b7ea920578ce0e84590d7ec2fe9dce94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_1x5x2.prefab using Guid(b7ea920578ce0e84590d7ec2fe9dce94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1d07b4a6118327318105433117bd94dd') in 0.019935 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T5_1x5x1.prefab
+  artifactKey: Guid(d6232cb396eb7f0448729c70815cb088) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T5_1x5x1.prefab using Guid(d6232cb396eb7f0448729c70815cb088) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6c3cdb255742e29cfd41226b4fb432ab') in 0.018572 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_Mound_T1_10x1x10.prefab
+  artifactKey: Guid(a0c0f984391bde34db83757f8f5d60df) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_Mound_T1_10x1x10.prefab using Guid(a0c0f984391bde34db83757f8f5d60df) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a0772dc062462e5a36320dbf8e7fbf3c') in 0.022759 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Terrain Blocks/Background_Assets/Hill_1.prefab
+  artifactKey: Guid(424e6e155553f9d4ca843513b6caabd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Terrain Blocks/Background_Assets/Hill_1.prefab using Guid(424e6e155553f9d4ca843513b6caabd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd89f6c883704160c434b456c7195b452') in 0.021297 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Blockout/Prefabs/Dynamic/Wires_Haging_Large_2.prefab
+  artifactKey: Guid(0f537530c709a4441b484cb88eeddfc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Dynamic/Wires_Haging_Large_2.prefab using Guid(0f537530c709a4441b484cb88eeddfc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ed7057349b43ce310333917c980234ef') in 0.020174 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Blockout/Prefabs/Dynamic/Breezeblock_Cracked_2.prefab
+  artifactKey: Guid(58a73ae6fb6a071479c83d7a30d2726b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Dynamic/Breezeblock_Cracked_2.prefab using Guid(58a73ae6fb6a071479c83d7a30d2726b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bbde2a4505c18f1d2e28c042177ba713') in 0.018191 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_Slope_Corner_1x1x5.prefab
+  artifactKey: Guid(47fb433a9a38053458841df7545eeb90) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_Slope_Corner_1x1x5.prefab using Guid(47fb433a9a38053458841df7545eeb90) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0a33c1957d720af2665e5ba3f69f819f') in 0.019086 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floor_2x-025x4.prefab
+  artifactKey: Guid(ab90d36a9ee06184b8a6bbf5e2dcac4c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floor_2x-025x4.prefab using Guid(ab90d36a9ee06184b8a6bbf5e2dcac4c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2fe5de79c0a420eea827cd558ab9cbec') in 0.018009 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T5_1x1x1.prefab
+  artifactKey: Guid(5c78d154702642742870286cf8d47435) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T5_1x1x1.prefab using Guid(5c78d154702642742870286cf8d47435) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3d2ce430adb1ef1f823b777591218d82') in 0.018630 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks_Bent/Block_Bend_Alt1_05x4x05.prefab
+  artifactKey: Guid(a388c45ccaca9e34fadd04d68ac405ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks_Bent/Block_Bend_Alt1_05x4x05.prefab using Guid(a388c45ccaca9e34fadd04d68ac405ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '57fd4ec33dfb14ee57e8c8666165e889') in 0.017640 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Hole_5x-025x3.prefab
+  artifactKey: Guid(b6245451f8ad66742856dfc7dc34041b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Hole_5x-025x3.prefab using Guid(b6245451f8ad66742856dfc7dc34041b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e076a34b4abfad95620884da27d06792') in 0.019983 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Pillars/Block_Pillar_T1_1x3x1.prefab
+  artifactKey: Guid(633d5a771e91ca244b28a23e9fb5330a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Pillars/Block_Pillar_T1_1x3x1.prefab using Guid(633d5a771e91ca244b28a23e9fb5330a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1453363116a7a721b0c755fd337ac8d0') in 0.017327 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_Slope_T1_1x05x2.prefab
+  artifactKey: Guid(877c975ebb8ae3b498ed22114ce489ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_Slope_T1_1x05x2.prefab using Guid(877c975ebb8ae3b498ed22114ce489ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '257a44ab3b5cd24eba3d4ddc9ecccb05') in 0.018651 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_T1_20x02x20.prefab
+  artifactKey: Guid(2174b55b1c82b8c4395617785a5aa9e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_T1_20x02x20.prefab using Guid(2174b55b1c82b8c4395617785a5aa9e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '91433013ac06b62d3c2abb3e99a0a9c7') in 0.019136 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_1x3x1.prefab
+  artifactKey: Guid(8b81ec77b8e14da40b652e1c4f6fa5da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_1x3x1.prefab using Guid(8b81ec77b8e14da40b652e1c4f6fa5da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '448708f61058d0df90330544f9c045f4') in 0.019134 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Floating_T1_1x-025x1.prefab
+  artifactKey: Guid(9248152b6047eab4083c5bea272b29ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Floating_T1_1x-025x1.prefab using Guid(9248152b6047eab4083c5bea272b29ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '001eed7339eff9b5eb48dd02698c754c') in 0.018703 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_T3_10x02x10.prefab
+  artifactKey: Guid(176b6ca35ff37664291208ca1dd4f59c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_T3_10x02x10.prefab using Guid(176b6ca35ff37664291208ca1dd4f59c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '67a6dfe4f1e3bbc56013fb4d51e259af') in 0.018753 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Sphere_Large_8x02x8.prefab
+  artifactKey: Guid(edd6c878eab70d541a48285da889fc5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Sphere_Large_8x02x8.prefab using Guid(edd6c878eab70d541a48285da889fc5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f06fdcc5afaf61be2355b4a8d680b81a') in 0.020179 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T1_05x1x05.prefab
+  artifactKey: Guid(d489a847fc1da8649a533c76fed6f66b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T1_05x1x05.prefab using Guid(d489a847fc1da8649a533c76fed6f66b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4fb8d294d4beab67f1b82c9584743d8f') in 0.019683 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Corner_T4_1x1x004.prefab
+  artifactKey: Guid(6932d96502a37894ab3aee681128a904) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Corner_T4_1x1x004.prefab using Guid(6932d96502a37894ab3aee681128a904) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f44b8eee20a7b7b3a5683e0201f625be') in 0.017798 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floor_Angle_4x-025x4.prefab
+  artifactKey: Guid(213d54c15cfcab749b12ad8b96a1ebad) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floor_Angle_4x-025x4.prefab using Guid(213d54c15cfcab749b12ad8b96a1ebad) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '47f54f8d4e4d32578de124557037b868') in 0.021708 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Foliage/Bush_2.prefab
+  artifactKey: Guid(d578dfff7d2aa5a44aa6b9047a27c9b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Foliage/Bush_2.prefab using Guid(d578dfff7d2aa5a44aa6b9047a27c9b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '444c2aa5ea9f8304513389bfbe49915f') in 0.130683 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_2x2x2.prefab
+  artifactKey: Guid(5b832f6a8d2b46243a12751c3340b948) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_2x2x2.prefab using Guid(5b832f6a8d2b46243a12751c3340b948) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8c539a37bd37e02f50c011c9da53042f') in 0.019812 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Blockout/Prefabs/Foliage/Vines_Small.prefab
+  artifactKey: Guid(8068030c2708ad840ae68983c9d9249a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Foliage/Vines_Small.prefab using Guid(8068030c2708ad840ae68983c9d9249a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5e4d94609510989975276d406dc0e66b') in 0.019575 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_1x05x4.prefab
+  artifactKey: Guid(da1f95bbb0333ac48bd5f6acaed6aabb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_1x05x4.prefab using Guid(da1f95bbb0333ac48bd5f6acaed6aabb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b286a7f43faaba3f2f1b0270a89a4e9c') in 0.018901 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T2_05x3x05.prefab
+  artifactKey: Guid(8a25f2354e96af94faaa825c358df70b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T2_05x3x05.prefab using Guid(8a25f2354e96af94faaa825c358df70b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '29ccfda2d23d96d8fdb39364ba04f9d5') in 0.020009 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_Slope_Corner_2x2x2.prefab
+  artifactKey: Guid(c6c654863892eaa4a8297d406acdadb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_Slope_Corner_2x2x2.prefab using Guid(c6c654863892eaa4a8297d406acdadb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ecebd9d0de2c9c13427a34a1eff52b21') in 0.018544 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Particles/Dust_Heavy_1.prefab
+  artifactKey: Guid(6bc12cb9f11800d49ae43437b62c06c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Particles/Dust_Heavy_1.prefab using Guid(6bc12cb9f11800d49ae43437b62c06c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8e1d5baca23045f342b3fcb8cc95344f') in 0.031466 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_05x5x1.prefab
+  artifactKey: Guid(822eec97dc661cf4581d16bbecdb56a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_05x5x1.prefab using Guid(822eec97dc661cf4581d16bbecdb56a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4400a585f287c3b968e29caae199bbc8') in 0.021386 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_05x4x05.prefab
+  artifactKey: Guid(b3eef3c2686021449a8793f47871ced1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_05x4x05.prefab using Guid(b3eef3c2686021449a8793f47871ced1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c8805a195e9fc984bf2897a764de582a') in 0.021157 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Hole_T2_1x-025x1.prefab
+  artifactKey: Guid(4e99a08d373ac904491c53b810e720b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Hole_T2_1x-025x1.prefab using Guid(4e99a08d373ac904491c53b810e720b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aa3114bded0d1a558aa968f0131b6383') in 0.019834 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Foliage/Bush_3.prefab
+  artifactKey: Guid(30276cc83e53e5345a6f6f7fbff454c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Foliage/Bush_3.prefab using Guid(30276cc83e53e5345a6f6f7fbff454c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b7d7466bbbdd6fcf20621fbef3802de5') in 0.022664 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Hole_3x-025x3.prefab
+  artifactKey: Guid(131b2c3b300fbeb4aa774eeefc48dc95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Hole_3x-025x3.prefab using Guid(131b2c3b300fbeb4aa774eeefc48dc95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7256aa694d2de5f35731d90c1a4124dc') in 0.020287 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Blockout/Prefabs/Dynamic/Wall_Box_With_Swing_Door_4.prefab
+  artifactKey: Guid(d5fae7c479eabe146be13de323446680) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Dynamic/Wall_Box_With_Swing_Door_4.prefab using Guid(d5fae7c479eabe146be13de323446680) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4c4a55d3635978d538a6994c333213f3') in 0.021157 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Corner_T4_1x1x006.prefab
+  artifactKey: Guid(1df4a9f7bed88c647a3dbccd74f72010) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Corner_T4_1x1x006.prefab using Guid(1df4a9f7bed88c647a3dbccd74f72010) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5c9cb7adcbf1096d0a89bf117a43cf0c') in 0.023036 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_05x4x4.prefab
+  artifactKey: Guid(4459fac03eb66bb4eb306681709ee5a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_05x4x4.prefab using Guid(4459fac03eb66bb4eb306681709ee5a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b9c06d4264010e01651670e7e0b4edd8') in 0.021959 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Blockout/Prefabs/Pipes/Pipe_Cross_1x05x1.prefab
+  artifactKey: Guid(f8101ae0d4429704497b09faf570d1d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Pipes/Pipe_Cross_1x05x1.prefab using Guid(f8101ae0d4429704497b09faf570d1d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd9231ec4e464775156a7475abea68c9c') in 0.022521 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Wall_Pillar_Cap_T2_1x05x1.prefab
+  artifactKey: Guid(8d1ffe2fd4a777142bf7e4f21565703d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Wall_Pillar_Cap_T2_1x05x1.prefab using Guid(8d1ffe2fd4a777142bf7e4f21565703d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '55530583b6eb677a12336e52c051e59c') in 0.025694 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T2_1x1x1.prefab
+  artifactKey: Guid(8015c71c2aeb9b045a20d130c781a517) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T2_1x1x1.prefab using Guid(8015c71c2aeb9b045a20d130c781a517) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd654cec4bfd213e384f67ef29ed6e76e') in 0.025955 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floor_Bend_Inner_2x-025x2.prefab
+  artifactKey: Guid(eb9b7adb749b0bd47a9fdf769e8a90be) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floor_Bend_Inner_2x-025x2.prefab using Guid(eb9b7adb749b0bd47a9fdf769e8a90be) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b5ac8bd1203f509d5ce0640a021281ec') in 0.022878 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Blockout/Prefabs/Pipes/Pipe_Thick_Bend_2x1x2.prefab
+  artifactKey: Guid(84ff94d7efbe62d49a0f8e5332768157) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Pipes/Pipe_Thick_Bend_2x1x2.prefab using Guid(84ff94d7efbe62d49a0f8e5332768157) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '12349c742cb63c246b7f2e693eafbcee') in 0.023348 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_Slope_T2_Inverse_Corner_05x05x05.prefab
+  artifactKey: Guid(8b1e1af7c8e5cce468a20cf0a973200b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_Slope_T2_Inverse_Corner_05x05x05.prefab using Guid(8b1e1af7c8e5cce468a20cf0a973200b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a152fa23ea4488a3e9c41f3d303e8079') in 0.023188 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Pipes/Pipe_Thick_Cross_1x1x1.prefab
+  artifactKey: Guid(fc2787d428dbe55428510b2785d105cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Pipes/Pipe_Thick_Cross_1x1x1.prefab using Guid(fc2787d428dbe55428510b2785d105cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c25fbc764226bfcd2ed25d7a9fbd33ca') in 0.019436 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Wall_Pillar_Cap_T4_1x1x1.prefab
+  artifactKey: Guid(dcead1b93e1ca06429b0fea5b024050f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Wall_Pillar_Cap_T4_1x1x1.prefab using Guid(dcead1b93e1ca06429b0fea5b024050f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f27c25c42bd205da65e4f1d2474edb0a') in 0.019194 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T4_1x1x1.prefab
+  artifactKey: Guid(4ff5506bb4054384b8e65a23154716b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T4_1x1x1.prefab using Guid(4ff5506bb4054384b8e65a23154716b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f7efcdc4f7931b8ec6ac37659011b5f9') in 0.020994 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Blockout/Prefabs/Dynamic/Barrel_Old.prefab
+  artifactKey: Guid(2959c6b2cd9c94f418883ecdde9f44cc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Dynamic/Barrel_Old.prefab using Guid(2959c6b2cd9c94f418883ecdde9f44cc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd3c1487a276ef768e719fa92777658dd') in 0.021245 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_05x025x2.prefab
+  artifactKey: Guid(6283bac7266270e4da8cd37e0a9f2132) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_05x025x2.prefab using Guid(6283bac7266270e4da8cd37e0a9f2132) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2bde2c1558a84a5f1730b49c02e73d36') in 0.018988 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_05x05x05.prefab
+  artifactKey: Guid(83bafed0d48c90945b9fb599a28f7c68) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_05x05x05.prefab using Guid(83bafed0d48c90945b9fb599a28f7c68) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '17ab9d617b49ff334d48b2d4fcd58b8b') in 0.020246 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Cracked_T1_3x-025x2.prefab
+  artifactKey: Guid(88df671253540b447b7ffbdd1dcf672c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Cracked_T1_3x-025x2.prefab using Guid(88df671253540b447b7ffbdd1dcf672c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6a17937ba767d5cec1201e7d15a6dc15') in 0.019545 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Blockout/Prefabs/Dynamic/Barricade_Broke_1.prefab
+  artifactKey: Guid(a74203224f143b24ca9a15a80c6d7feb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Dynamic/Barricade_Broke_1.prefab using Guid(a74203224f143b24ca9a15a80c6d7feb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f8d89bea62861d4b08762dca9deb50fd') in 0.034034 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Wall_Pillar_Cap2_T1_1x1x1.prefab
+  artifactKey: Guid(4ecf23b6a16d3cb42b6e053b9e6b3e68) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Wall_Pillar_Cap2_T1_1x1x1.prefab using Guid(4ecf23b6a16d3cb42b6e053b9e6b3e68) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'af4b7ec86d8a08c465a822d5433f19da') in 0.021886 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Blockout/Prefabs/Pipes/Tube_Half_Hole_Large_8x4x12.prefab
+  artifactKey: Guid(937f0634280a7ee44b12124b6b2e9390) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Pipes/Tube_Half_Hole_Large_8x4x12.prefab using Guid(937f0634280a7ee44b12124b6b2e9390) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8012e56781e533cef210f662283249eb') in 0.021294 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_Slope_Outer_T1_10x1x10.prefab
+  artifactKey: Guid(9c05876dbdebac94d869b37db1cf03e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_Slope_Outer_T1_10x1x10.prefab using Guid(9c05876dbdebac94d869b37db1cf03e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '01ec8b3b432aac72249912be8db46cae') in 0.044106 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Blockout/Prefabs/Pipes/Tube_Hole_Large_8x8x12.prefab
+  artifactKey: Guid(c1f4369156bfcd440b1ead615157a2f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Pipes/Tube_Hole_Large_8x8x12.prefab using Guid(c1f4369156bfcd440b1ead615157a2f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '682753ca9bb77a6356344726dd524a76') in 0.019354 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Blockout/Prefabs/Pipes/Tube_Hole_Small_8x8x8.prefab
+  artifactKey: Guid(4fb8c09b7a5c6e542abe168335d80fca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Pipes/Tube_Hole_Small_8x8x8.prefab using Guid(4fb8c09b7a5c6e542abe168335d80fca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a8a9b57a1f7a8352c2e9974dd6ee5563') in 0.019782 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Blockout/Prefabs/Pipes/Tube_Quater_4x4x4.prefab
+  artifactKey: Guid(66828b0e3e55d7047a44f829e0d721f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Pipes/Tube_Quater_4x4x4.prefab using Guid(66828b0e3e55d7047a44f829e0d721f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '481031fb15658c346df90677686e1868') in 0.020092 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_Bend_Outer_10x02x10.prefab
+  artifactKey: Guid(350076b9e19a2f849bc308746af5fec8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_Bend_Outer_10x02x10.prefab using Guid(350076b9e19a2f849bc308746af5fec8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'be175f466471bf95478f9c6a6dca831f') in 0.020363 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Corner Inner/Block_Inner_Corner_T2_1x3x1.prefab
+  artifactKey: Guid(a4a188a1b5db8a34bb9e10cd3d7008ef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Corner Inner/Block_Inner_Corner_T2_1x3x1.prefab using Guid(a4a188a1b5db8a34bb9e10cd3d7008ef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b477a869066b85705e93031f5ba6657b') in 0.020154 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_Corner_T4_1x025x1.prefab
+  artifactKey: Guid(ed0f01540132f224aa8f43972c42ce3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_Corner_T4_1x025x1.prefab using Guid(ed0f01540132f224aa8f43972c42ce3a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e775f980b03bbd5df1b453df7681491b') in 0.018426 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Pebbles_Large_2.prefab
+  artifactKey: Guid(89f148d338d4d5549b8921d7f7a4e5e8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Pebbles_Large_2.prefab using Guid(89f148d338d4d5549b8921d7f7a4e5e8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4964e3b159e31a91ad6e841a53d20026') in 0.019052 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_1x2x2.prefab
+  artifactKey: Guid(13d93703ab042bf4a8aec9be1826979c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_1x2x2.prefab using Guid(13d93703ab042bf4a8aec9be1826979c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4381bc8ba2dad4fe6cb11d96220e8d12') in 0.020740 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Pebbles_Small_1.prefab
+  artifactKey: Guid(759ebc4812737b145aa4903f7b68a5d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Pebbles_Small_1.prefab using Guid(759ebc4812737b145aa4903f7b68a5d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3ba74a8fe0a9f6b7ad7b3c14fb2a546c') in 0.019437 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_Mound_Down_20x02x20.prefab
+  artifactKey: Guid(3144f6096d10e814aa6785ba63285156) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_Mound_Down_20x02x20.prefab using Guid(3144f6096d10e814aa6785ba63285156) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aad8e5f17cda95bf5087f4be237cea67') in 0.019204 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_Slope_Corner_1x05x3.prefab
+  artifactKey: Guid(f0f9f5c6d3ae8e74694ccbb1c5997915) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_Slope_Corner_1x05x3.prefab using Guid(f0f9f5c6d3ae8e74694ccbb1c5997915) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '312b7eaf6b6be5756b3b916da6d72f37') in 0.022851 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Rock_Block_1x1x1.prefab
+  artifactKey: Guid(a3415282f7fbb604d93853abe707b2c3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Rock_Block_1x1x1.prefab using Guid(a3415282f7fbb604d93853abe707b2c3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c2b5bdaa3ed1b71a22f8f3292469fd93') in 0.020890 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Blockout/Prefabs/Pipes/Pipe_Bend_3x05x3.prefab
+  artifactKey: Guid(42c053a288c12944191856558ea4ede7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Pipes/Pipe_Bend_3x05x3.prefab using Guid(42c053a288c12944191856558ea4ede7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a278c6126154800dfa7daa9eaaf03f14') in 0.020066 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_T1_10x02x10.prefab
+  artifactKey: Guid(9a7884fc443955e4c91b97aa91177458) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_T1_10x02x10.prefab using Guid(9a7884fc443955e4c91b97aa91177458) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e6c36ed32038a0de9182a406ee0f5270') in 0.022144 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_Slope_1x3x1.prefab
+  artifactKey: Guid(4d8bfafbab843a5458381695290a40bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_Slope_1x3x1.prefab using Guid(4d8bfafbab843a5458381695290a40bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '00df1344a20ca5127712772d63b97c6c') in 0.021745 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks_Bent/Block_Bend_Alt1_05x2x05.prefab
+  artifactKey: Guid(656c41730d0ca60449828a28160d716c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks_Bent/Block_Bend_Alt1_05x2x05.prefab using Guid(656c41730d0ca60449828a28160d716c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f3dd7889a35d079461b837202f8a1270') in 0.019221 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Blockout/Prefabs/Particles/Fire_Ground_1x3.prefab
+  artifactKey: Guid(3db33a418d718784caaabe2d37d8a0a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Particles/Fire_Ground_1x3.prefab using Guid(3db33a418d718784caaabe2d37d8a0a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '25a982cc7610e866f19a6f1812372e48') in 0.014612 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_RockFace_Inner_10x3x10.prefab
+  artifactKey: Guid(a9d50c3c4a576d44d9cbd7cb13f4c05e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_RockFace_Inner_10x3x10.prefab using Guid(a9d50c3c4a576d44d9cbd7cb13f4c05e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '18a5f87465efd9498260229091d537e5') in 0.019400 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Rock_Block_4x4x4.prefab
+  artifactKey: Guid(96d0d6b6fcc3be04eb15060b275c9e41) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Rock_Block_4x4x4.prefab using Guid(96d0d6b6fcc3be04eb15060b275c9e41) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '57752d5a56e9569e382b2fd137fd9b8f') in 0.020380 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Terrain Blocks/Background_Assets/Mountain_2.prefab
+  artifactKey: Guid(7a7ff3d335505a04fb80b2668e2033cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Terrain Blocks/Background_Assets/Mountain_2.prefab using Guid(7a7ff3d335505a04fb80b2668e2033cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c14bc444972b7ae63f4605a3257fdbde') in 0.019018 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floor_Bend_Outer_5x-025x5.prefab
+  artifactKey: Guid(bb7f2577b8f14254e9527bb3d92feda6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floor_Bend_Outer_5x-025x5.prefab using Guid(bb7f2577b8f14254e9527bb3d92feda6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '02ca111cb7e7b76f8cd49607b1f297e5') in 0.018078 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Corner_T3_1x1x003.prefab
+  artifactKey: Guid(071f6dff2665bf54bb212f434652d1d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Corner_T3_1x1x003.prefab using Guid(071f6dff2665bf54bb212f434652d1d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '82a7564ac49a4cdd5e05652a3b43b4d7') in 0.020017 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Rock_Block_1x3x1.prefab
+  artifactKey: Guid(0ab64c599c90cd74fbfed838eba81136) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Rock_Block_1x3x1.prefab using Guid(0ab64c599c90cd74fbfed838eba81136) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '01dc0c592b49486474778b2edfe99177') in 0.019591 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Blockout/Prefabs/Dynamic/Pallet_Closed 1.prefab
+  artifactKey: Guid(db043a114670ff7498eb6c73d472534c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Dynamic/Pallet_Closed 1.prefab using Guid(db043a114670ff7498eb6c73d472534c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0fd016c6b25b12e0ba7f495bc7aa7f32') in 0.018768 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T3_1x5x1.prefab
+  artifactKey: Guid(923c51b431a9b454d96a68b6e2391f6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T3_1x5x1.prefab using Guid(923c51b431a9b454d96a68b6e2391f6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd6489a145ba7af70d66331c63fe7b484') in 0.021105 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Dynamic/Wall_Box_With_Swing_Door_3.prefab
+  artifactKey: Guid(e398dc49f18315d4a91cd5c8f007781f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Dynamic/Wall_Box_With_Swing_Door_3.prefab using Guid(e398dc49f18315d4a91cd5c8f007781f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c87bf32a84343d4e013108e4a45f757b') in 0.019695 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Rock_large_T1_6x8x6.prefab
+  artifactKey: Guid(5d9e502cb36fa0543b9dab61f8be7679) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Rock_large_T1_6x8x6.prefab using Guid(5d9e502cb36fa0543b9dab61f8be7679) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c1811c8adb57a627f571788795be6eab') in 0.020265 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_Bend_Inner_10x02x10.prefab
+  artifactKey: Guid(3ba71b7739c17b84a80542f088b93c07) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_Bend_Inner_10x02x10.prefab using Guid(3ba71b7739c17b84a80542f088b93c07) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '42d03e9d3cc4aac9c53b169a7e0ce20f') in 0.019102 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_Slope_Corner_1x05x4.prefab
+  artifactKey: Guid(f20d8d76fdcd04b46a3b5158c75c4bcf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_Slope_Corner_1x05x4.prefab using Guid(f20d8d76fdcd04b46a3b5158c75c4bcf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd70a658fbfb848e1defb8e24da83e3e7') in 0.020602 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Rock_Med_T2_2x4x2.prefab
+  artifactKey: Guid(6624ff8c3523e30439d271a74d73498c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Rock_Med_T2_2x4x2.prefab using Guid(6624ff8c3523e30439d271a74d73498c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '760470926ee2608cf5940006c2dce465') in 0.021466 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Wall_Pillar_Cap_T3_1x1x1.prefab
+  artifactKey: Guid(f1a05e6393574eb438efc18905643b54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Wall_Pillar_Cap_T3_1x1x1.prefab using Guid(f1a05e6393574eb438efc18905643b54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '81d132219f5ff1f11a8262e007409b0f') in 0.021453 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Cap_T1_1x05x1.prefab
+  artifactKey: Guid(e64bf7ccdf686124daf04974333f3491) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Cap_T1_1x05x1.prefab using Guid(e64bf7ccdf686124daf04974333f3491) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '90d6ffda346f31143e16547e3fbe49a6') in 0.023669 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Rock_Small_T3_1x2x1.prefab
+  artifactKey: Guid(767f8ab674beee042b6be43da245dbb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Rock_Small_T3_1x2x1.prefab using Guid(767f8ab674beee042b6be43da245dbb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e846a6a5feb0e09ff427ec0b892287d8') in 0.020448 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Rock_Small_T4_1x2x002.prefab
+  artifactKey: Guid(17346e1fff8e63441abf0fdb9a09f144) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Rock_Small_T4_1x2x002.prefab using Guid(17346e1fff8e63441abf0fdb9a09f144) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ab268b5f2ea94f9edff66c641a8bd67d') in 0.018262 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Rock_Walkable_Large_1.prefab
+  artifactKey: Guid(93c4f2045948968409fcd77fd8503da4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Rock_Walkable_Large_1.prefab using Guid(93c4f2045948968409fcd77fd8503da4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '41aa5b6f5dea3a3d0616145c17730623') in 0.020986 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Blockout/Prefabs/Dynamic/Cone_1.prefab
+  artifactKey: Guid(efad4c19acee8df46a348a9825cde25a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Dynamic/Cone_1.prefab using Guid(efad4c19acee8df46a348a9825cde25a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5aa2ae6744660b3eedd22c0162a6648c') in 0.026082 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Blockout/Prefabs/Dynamic/Wires_Haging_Large_3_Alt_1.prefab
+  artifactKey: Guid(48f452e3bef3f884d97fc720513cdbfd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Dynamic/Wires_Haging_Large_3_Alt_1.prefab using Guid(48f452e3bef3f884d97fc720513cdbfd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0f66cb9486d5967df4c419791b6b9582') in 0.027921 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Rock_Flatbottom_Small_T2_2x2x2.prefab
+  artifactKey: Guid(418c42809bb984d46a62d4a0af1aa057) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Rock_Flatbottom_Small_T2_2x2x2.prefab using Guid(418c42809bb984d46a62d4a0af1aa057) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1ba7d9fd7a37904cbfa34d5acb5e48be') in 0.028058 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Rock_Walkable_Med_2.prefab
+  artifactKey: Guid(648c56da8ca6cf144a1ebfdfd45e7ef0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Rock_Walkable_Med_2.prefab using Guid(648c56da8ca6cf144a1ebfdfd45e7ef0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0fa2e6569f547615a66696dc7048dada') in 0.025705 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Rock_Walkable_Med_3.prefab
+  artifactKey: Guid(65d5af6f03421ed48bc65636d3b70a87) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Rock_Walkable_Med_3.prefab using Guid(65d5af6f03421ed48bc65636d3b70a87) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9e41bb2e0dcad9de0de96ba870fe0bbb') in 0.031190 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Rock_Walkable_Med_5.prefab
+  artifactKey: Guid(d7a45af8335c77c4283e5eda2926617e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Rock_Walkable_Med_5.prefab using Guid(d7a45af8335c77c4283e5eda2926617e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e2d3b527be60dddc86bc680a271e8c8b') in 0.027489 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Blockout/Prefabs/Particles/Rain_1.prefab
+  artifactKey: Guid(04cadec1622a78440abe6971c5596979) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Particles/Rain_1.prefab using Guid(04cadec1622a78440abe6971c5596979) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ffe1e98fd45adbe5026c23c72701ed67') in 0.017389 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_Slope_T1_1x05x4.prefab
+  artifactKey: Guid(4a3794c067eec114aa9492a210f278f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_Slope_T1_1x05x4.prefab using Guid(4a3794c067eec114aa9492a210f278f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '629a35bcbd9d9945585c9dd1e57136e9') in 0.022524 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Rock_Walkable_Small_3.prefab
+  artifactKey: Guid(575ecff5117590044bcd156202d630c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Rock_Walkable_Small_3.prefab using Guid(575ecff5117590044bcd156202d630c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f1288841dcb3eb06dd4d7240b3274436') in 0.021504 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floor_2x-025x5.prefab
+  artifactKey: Guid(9d30b5eb9fa4dda4ead9a13030de998a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floor_2x-025x5.prefab using Guid(9d30b5eb9fa4dda4ead9a13030de998a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7ad386a43ddb90a9f34243615c5a4804') in 0.022793 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks_Bent/Block_Bend_1x4x1.prefab
+  artifactKey: Guid(3ccf50e4f95eeda4abf4374d2a47c9f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks_Bent/Block_Bend_1x4x1.prefab using Guid(3ccf50e4f95eeda4abf4374d2a47c9f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b09ae45bee3d1bdd20ae8cb4b6b9b32a') in 0.022316 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Rocks/Rock_Walkable_Small_4.prefab
+  artifactKey: Guid(5fd4c7dea54155a4eb97a74237bbc86d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Rocks/Rock_Walkable_Small_4.prefab using Guid(5fd4c7dea54155a4eb97a74237bbc86d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a6b338e1a98ecd9bd7ab44b524406fd7') in 0.019560 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Blockout/Prefabs/Stairs & Slopes/Slope_2x3x6.prefab
+  artifactKey: Guid(cafcf87df2aec494aba4853b0daf40dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Stairs & Slopes/Slope_2x3x6.prefab using Guid(cafcf87df2aec494aba4853b0daf40dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7ca0b7bf76b1cb592cecef650aed1ed2') in 0.020723 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Stairs & Slopes/Slope_Bend_3x2x3.prefab
+  artifactKey: Guid(6537ea9cdd3eb8f4bb52867db32532ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Stairs & Slopes/Slope_Bend_3x2x3.prefab using Guid(6537ea9cdd3eb8f4bb52867db32532ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5eb0e13bc9b425ac8c9e65b733860c67') in 0.020178 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Blockout/Prefabs/Stairs & Slopes/Slope_Bend_4x3x4.prefab
+  artifactKey: Guid(6fdc3037222ca4c4baeb48d7c6be3f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Stairs & Slopes/Slope_Bend_4x3x4.prefab using Guid(6fdc3037222ca4c4baeb48d7c6be3f52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a7c6b54ea3f3b2018e23926f5f143a69') in 0.018391 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Stairs & Slopes/Slope_Corner_2x1x2.prefab
+  artifactKey: Guid(6a7cc02cd0fbc824a82748f6a3084457) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Stairs & Slopes/Slope_Corner_2x1x2.prefab using Guid(6a7cc02cd0fbc824a82748f6a3084457) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e5fcfa32b40d489d0dc5a703a6475fc9') in 0.022124 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_3x05x05.prefab
+  artifactKey: Guid(b6004cbd47b79d645ab91695a55c6454) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Blocks Floor Slope/Block_3x05x05.prefab using Guid(b6004cbd47b79d645ab91695a55c6454) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b968b18806751e19e579cf84d2ff3748') in 0.019124 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Box_2x2x4.prefab
+  artifactKey: Guid(7d8f35088ef901b41a5a6ecbff4eb5cc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Box_2x2x4.prefab using Guid(7d8f35088ef901b41a5a6ecbff4eb5cc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'edc49d1201ce7ac3f477938b4dab0d05') in 0.024348 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Box_2x3x6.prefab
+  artifactKey: Guid(9ed46c4af4ad7694b9d931e4323fab1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Box_2x3x6.prefab using Guid(9ed46c4af4ad7694b9d931e4323fab1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f65b8b3602279adb81bc0f7cba356c70') in 0.019076 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Block_1x025x1.prefab
+  artifactKey: Guid(053e4bf573bbc17408e0b8a61d7927a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_1x025x1.prefab using Guid(053e4bf573bbc17408e0b8a61d7927a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7c7c7c4bfa2b22ed35840df388b39425') in 0.019159 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Closed_2x2x4.prefab
+  artifactKey: Guid(03fa05a077997ca4798fe94c690ec578) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Closed_2x2x4.prefab using Guid(03fa05a077997ca4798fe94c690ec578) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6950374f31a1ebb9511413b2114b4b94') in 0.019811 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Open_2x1x2.prefab
+  artifactKey: Guid(0c2d12c863e23e14cb0de0075710b2e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Open_2x1x2.prefab using Guid(0c2d12c863e23e14cb0de0075710b2e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cbd89b7aaaeb34a044205af708cfadbc') in 0.020270 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks_Bent/Block_Bend_Alt1_05x2x1.prefab
+  artifactKey: Guid(e61477632f13f274a9509c7888347f70) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks_Bent/Block_Bend_Alt1_05x2x1.prefab using Guid(e61477632f13f274a9509c7888347f70) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd5f4febe4cc01de2bbc1ba1d43ef1456') in 0.022064 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Small_1x025x1.prefab
+  artifactKey: Guid(ef18eedd7874dea419fdd2d4dbf34725) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Small_1x025x1.prefab using Guid(ef18eedd7874dea419fdd2d4dbf34725) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2b575705aad9c6a397301f54ae121a67') in 0.020457 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Cracked_T1_2x-025x2.prefab
+  artifactKey: Guid(f10d9dd970615ee46892eb3b1a9d9926) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Cracked_T1_2x-025x2.prefab using Guid(f10d9dd970615ee46892eb3b1a9d9926) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '182382242b4cd8a70d43b8d50d3b128e') in 0.017966 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Small_Corner1_1x025x1.prefab
+  artifactKey: Guid(87524157bbf537f4ca62542e01d17561) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Small_Corner1_1x025x1.prefab using Guid(87524157bbf537f4ca62542e01d17561) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '14babb538b8b61d3564ff88f211f8fbe') in 0.020616 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Small_Corner2_1x025x1.prefab
+  artifactKey: Guid(d9a7355abee20084ebf13b3fc61deb76) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Small_Corner2_1x025x1.prefab using Guid(d9a7355abee20084ebf13b3fc61deb76) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c49ee6acd5b6a78bab39b60a4b53dcb2') in 0.021008 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.055090 seconds.
+  path: Assets/Blockout/Prefabs/Tri Prefabs/Tri_Floor.prefab
+  artifactKey: Guid(5a87460222b6d7d44a586fcde91560b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Tri Prefabs/Tri_Floor.prefab using Guid(5a87460222b6d7d44a586fcde91560b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '324598233a7afe74b404d8ea5d63ecea') in 0.019415 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.175519 seconds.
+  path: Assets/Blockout/Prefabs/Walls/Wall_025x3x4.prefab
+  artifactKey: Guid(bb8a1b667e934a3408a16ef48eda3576) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Prefabs/Walls/Wall_025x3x4.prefab using Guid(bb8a1b667e934a3408a16ef48eda3576) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f63476dc656b4ca4d108886c89a292f0') in 0.019786 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.661304 seconds.
+  path: Assets/Blockout/Resources/Blockout/Area_Models/Area_Comment.prefab
+  artifactKey: Guid(245540f0fe790134cbba184dbffb8285) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Resources/Blockout/Area_Models/Area_Comment.prefab using Guid(245540f0fe790134cbba184dbffb8285) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2a0ab3a86f93eeb71953c30bf500ad3c') in 0.046765 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 98
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SimpleSky/Prefabs/Cloud_01.prefab
+  artifactKey: Guid(09062dc0008857b46aaacdb7206f1453) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleSky/Prefabs/Cloud_01.prefab using Guid(09062dc0008857b46aaacdb7206f1453) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'caebf2cb283977e442151d3f668f1ae8') in 0.014428 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Blockout/Resources/Blockout/Pins/Pin_4_Hexagon.prefab
+  artifactKey: Guid(8f8b931d6fbaad144b4ae864591bef92) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockout/Resources/Blockout/Pins/Pin_4_Hexagon.prefab using Guid(8f8b931d6fbaad144b4ae864591bef92) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1444f6b60d1c4ff96f5ba0924349b5f8') in 0.028049 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
