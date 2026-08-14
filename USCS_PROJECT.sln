@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RadicalForge.Blockout", "RadicalForge.Blockout.csproj", "{F8A596E7-1FD1-619C-C865-ABC8D296CCD5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RadicalForge.Blockout.Editor", "RadicalForge.Blockout.Editor.csproj", "{1B8791F5-B90B-A4E7-444A-AB18915F78BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F8A596E7-1FD1-619C-C865-ABC8D296CCD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8A596E7-1FD1-619C-C865-ABC8D296CCD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8A596E7-1FD1-619C-C865-ABC8D296CCD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8A596E7-1FD1-619C-C865-ABC8D296CCD5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B8791F5-B90B-A4E7-444A-AB18915F78BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B8791F5-B90B-A4E7-444A-AB18915F78BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B8791F5-B90B-A4E7-444A-AB18915F78BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B8791F5-B90B-A4E7-444A-AB18915F78BC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
