@@ -1,5 +1,9 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 ﻿{"cameraMode":{"drawMode":0,"name":"Shaded","section":"Shading Mode"},"sceneLighting":true,"audioPlay":false,"sceneViewState":{"m_AlwaysRefresh":false,"showFog":true,"showSkybox":true,"showFlares":true,"showImageEffects":true,"showParticleSystems":true,"showVisualEffectGraphs":true,"m_FxEnabled":true},"in2DMode":false,"pivot":{"x":36.80833053588867,"y":4.648763179779053,"z":118.90078735351563},"rotation":{"x":-0.17309938371181489,"y":0.18934667110443116,"z":-0.034047771245241168,"w":-0.9661592245101929},"size":14.259482383728028,"orthographic":false}
 =======
 ﻿{"cameraMode":{"drawMode":0,"name":"Shaded","section":"Shading Mode"},"sceneLighting":true,"audioPlay":false,"sceneViewState":{"m_AlwaysRefresh":false,"showFog":true,"showSkybox":true,"showFlares":true,"showImageEffects":true,"showParticleSystems":true,"showVisualEffectGraphs":true,"m_FxEnabled":true},"in2DMode":false,"pivot":{"x":-203.48641967773438,"y":-89.29334259033203,"z":-9.486875534057618},"rotation":{"x":-0.1265554130077362,"y":0.7265792489051819,"z":-0.13931846618652345,"w":-0.6611319780349731},"size":135.41773986816407,"orthographic":false}
+>>>>>>> TesteR
+=======
+﻿{"cameraMode":{"drawMode":0,"name":"Shaded","section":"Shading Mode"},"sceneLighting":true,"audioPlay":false,"sceneViewState":{"m_AlwaysRefresh":false,"showFog":true,"showSkybox":true,"showFlares":true,"showImageEffects":true,"showParticleSystems":true,"showVisualEffectGraphs":true,"m_FxEnabled":true},"in2DMode":false,"pivot":{"x":-208.34242248535157,"y":-79.34004211425781,"z":-0.179513081908226},"rotation":{"x":-0.1265554130077362,"y":0.7265792489051819,"z":-0.13931846618652345,"w":-0.6611319780349731},"size":143.4508056640625,"orthographic":false}
 >>>>>>> TesteR

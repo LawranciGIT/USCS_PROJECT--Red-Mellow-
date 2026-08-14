@@ -1,6 +1,6 @@
 Using pre-set license
 Built from '2022.3/staging' branch; Version is '2022.3.22f1 (887be4894c44) revision 8944612'; Using compiler version '192829333'; Build Type 'Release'
-OS: 'Windows 10  (10.0.19045) 64bit CoreSingleLanguage' Language: 'pt' Physical Memory: 8060 MB
+OS: 'Windows 11  (10.0.22631) 64bit Professional' Language: 'pt' Physical Memory: 32107 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
 
 COMMAND LINE ARGUMENTS:
@@ -11,6 +11,7 @@ C:\Program Files\Unity\Hub\Editor\2022.3.22f1\Editor\Unity.exe
 -name
 AssetImportWorker1
 -projectPath
+<<<<<<< HEAD
 <<<<<<< HEAD
 C:/Users/rafael.augusto_uscso/Documents/USCS_PROJECT--Red-Mellow-
 -logFile
@@ -27,6 +28,15 @@ Logs/AssetImportWorker1.log
 49643
 Successfully changed project path to: C:/Users/Rafael/Documents/GitHub/USCS_PROJECT--Red-Mellow-
 C:/Users/Rafael/Documents/GitHub/USCS_PROJECT--Red-Mellow-
+>>>>>>> TesteR
+=======
+C:/Users/rafael.augusto_uscso/Documents/USCS_PROJECT--Red-Mellow-
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+62251
+Successfully changed project path to: C:/Users/rafael.augusto_uscso/Documents/USCS_PROJECT--Red-Mellow-
+C:/Users/rafael.augusto_uscso/Documents/USCS_PROJECT--Red-Mellow-
 >>>>>>> TesteR
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-bucket-allocator-granularity=16"
@@ -60,6 +70,7 @@ C:/Users/Rafael/Documents/GitHub/USCS_PROJECT--Red-Mellow-
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
 <<<<<<< HEAD
+<<<<<<< HEAD
 Player connection [1988] Host "[IP] 10.200.50.36 [Port] 0 [Flags] 2 [Guid] 522784549 [EditorId] 522784549 [Version] 1048832 [Id] WindowsEditor(7,LAB-B1-18) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
 
 Player connection [1988] Host "[IP] 10.200.50.36 [Port] 0 [Flags] 2 [Guid] 522784549 [EditorId] 522784549 [Version] 1048832 [Id] WindowsEditor(7,LAB-B1-18) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
@@ -72,35 +83,48 @@ Initialize engine version: 2022.3.22f1 (887be4894c44)
 [Subsystems] Discovering subsystems at path C:/Users/rafael.augusto_uscso/Documents/USCS_PROJECT--Red-Mellow-/Assets
 =======
 Player connection [11516] Host "[IP] 192.168.0.11 [Port] 0 [Flags] 2 [Guid] 2215320422 [EditorId] 2215320422 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-S3A36M95) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+=======
+Player connection [8124] Host "[IP] 10.200.50.36 [Port] 0 [Flags] 2 [Guid] 2801805650 [EditorId] 2801805650 [Version] 1048832 [Id] WindowsEditor(7,LAB-B1-18) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+>>>>>>> TesteR
 
-Player connection [11516] Host "[IP] 192.168.0.11 [Port] 0 [Flags] 2 [Guid] 2215320422 [EditorId] 2215320422 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-S3A36M95) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [8124] Host "[IP] 10.200.50.36 [Port] 0 [Flags] 2 [Guid] 2801805650 [EditorId] 2801805650 [Version] 1048832 [Id] WindowsEditor(7,LAB-B1-18) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
 
-[Physics::Module] Initialized MultithreadedJobDispatcher with 3 workers.
-Refreshing native plugins compatible for Editor in 36.54 ms, found 4 plugins.
+[Physics::Module] Initialized MultithreadedJobDispatcher with 15 workers.
+Refreshing native plugins compatible for Editor in 14.39 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2022.3.22f1 (887be4894c44)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/Resources/UnitySubsystems
+<<<<<<< HEAD
 [Subsystems] Discovering subsystems at path C:/Users/Rafael/Documents/GitHub/USCS_PROJECT--Red-Mellow-/Assets
+>>>>>>> TesteR
+=======
+[Subsystems] Discovering subsystems at path C:/Users/rafael.augusto_uscso/Documents/USCS_PROJECT--Red-Mellow-/Assets
 >>>>>>> TesteR
 GfxDevice: creating device client; threaded=0; jobified=0
 Direct3D:
     Version:  Direct3D 11.0 [level 11.1]
-    Renderer: Intel(R) HD Graphics 620 (ID=0x5916)
-    Vendor:   Intel
-    VRAM:     4030 MB
-    Driver:   23.20.16.5038
+    Renderer: AMD Radeon(TM) Graphics (ID=0x1638)
+    Vendor:   ATI
+    VRAM:     16053 MB
+    Driver:   31.0.21924.61
 Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/MonoBleedingEdge/etc'
 <<<<<<< HEAD
+<<<<<<< HEAD
 Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56244
 =======
 Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56340
 >>>>>>> TesteR
+=======
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56884
+>>>>>>> TesteR
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+<<<<<<< HEAD
 <<<<<<< HEAD
 Registered in 0.022920 seconds.
 - Loaded All Assemblies, in  0.379 seconds
@@ -108,8 +132,14 @@ Registered in 0.022920 seconds.
 Registered in 0.017472 seconds.
 - Loaded All Assemblies, in  0.806 seconds
 >>>>>>> TesteR
+=======
+Registered in 0.018622 seconds.
+- Loaded All Assemblies, in  0.378 seconds
+>>>>>>> TesteR
 Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
 Mono: successfully reloaded assembly
+<<<<<<< HEAD
 <<<<<<< HEAD
 - Finished resetting the current domain, in  0.262 seconds
 Domain Reload Profiling: 636ms
@@ -119,10 +149,16 @@ Domain Reload Profiling: 636ms
 Domain Reload Profiling: 1368ms
 	BeginReloadAssembly (315ms)
 >>>>>>> TesteR
+=======
+- Finished resetting the current domain, in  0.257 seconds
+Domain Reload Profiling: 631ms
+	BeginReloadAssembly (119ms)
+>>>>>>> TesteR
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
+<<<<<<< HEAD
 <<<<<<< HEAD
 		CreateAndSetChildDomain (1ms)
 	RebuildCommonClasses (33ms)
@@ -154,23 +190,37 @@ Domain Reload Profiling: 1368ms
 	initialDomainReloadingComplete (114ms)
 	LoadAllAssembliesAndSetupDomain (231ms)
 		LoadAssemblies (309ms)
+=======
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (34ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (76ms)
+	LoadAllAssembliesAndSetupDomain (136ms)
+		LoadAssemblies (115ms)
+>>>>>>> TesteR
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (227ms)
-			TypeCache.Refresh (226ms)
-				TypeCache.ScanAssembly (207ms)
-			ScanForSourceGeneratedMonoScriptInfo (0ms)
-			ResolveRequiredComponents (1ms)
-	FinalizeReload (565ms)
+		AnalyzeDomain (133ms)
+			TypeCache.Refresh (132ms)
+				TypeCache.ScanAssembly (118ms)
+			ScanForSourceGeneratedMonoScriptInfo (1ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (258ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (444ms)
+		SetupLoadedEditorAssemblies (205ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (22ms)
-			SetLoadedEditorAssemblies (16ms)
+			InitializePlatformSupportModulesInManaged (14ms)
+			SetLoadedEditorAssemblies (5ms)
 			RefreshPlugins (0ms)
+<<<<<<< HEAD
 			BeforeProcessingInitializeOnLoad (6ms)
 			ProcessInitializeOnLoadAttributes (280ms)
 			ProcessInitializeOnLoadMethodAttributes (119ms)
+>>>>>>> TesteR
+=======
+			BeforeProcessingInitializeOnLoad (3ms)
+			ProcessInitializeOnLoadAttributes (135ms)
+			ProcessInitializeOnLoadMethodAttributes (47ms)
 >>>>>>> TesteR
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
@@ -180,14 +230,21 @@ Domain Reload Profiling: 1368ms
 Worker process is ready to serve import requests
 Begin MonoManager ReloadAssembly
 <<<<<<< HEAD
+<<<<<<< HEAD
 - Loaded All Assemblies, in  0.802 seconds
 Refreshing native plugins compatible for Editor in 7.29 ms, found 4 plugins.
 =======
 - Loaded All Assemblies, in  1.600 seconds
 Refreshing native plugins compatible for Editor in 8.34 ms, found 4 plugins.
 >>>>>>> TesteR
+=======
+- Loaded All Assemblies, in  0.834 seconds
+Refreshing native plugins compatible for Editor in 9.10 ms, found 4 plugins.
+>>>>>>> TesteR
 Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
 Mono: successfully reloaded assembly
+<<<<<<< HEAD
 <<<<<<< HEAD
 - Finished resetting the current domain, in  0.546 seconds
 Domain Reload Profiling: 1339ms
@@ -234,49 +291,60 @@ Total: 3.188200 ms (FindLiveObjects: 0.302200 ms CreateObjectMapping: 0.098700 m
 - Finished resetting the current domain, in  1.755 seconds
 Domain Reload Profiling: 3350ms
 	BeginReloadAssembly (512ms)
+=======
+- Finished resetting the current domain, in  0.633 seconds
+Domain Reload Profiling: 1459ms
+	BeginReloadAssembly (168ms)
+>>>>>>> TesteR
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (27ms)
+		DisableScriptedObjects (5ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (72ms)
-	RebuildCommonClasses (139ms)
-	RebuildNativeTypeToScriptingClass (27ms)
-	initialDomainReloadingComplete (87ms)
-	LoadAllAssembliesAndSetupDomain (829ms)
-		LoadAssemblies (773ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (57ms)
+	LoadAllAssembliesAndSetupDomain (557ms)
+		LoadAssemblies (452ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (324ms)
-			TypeCache.Refresh (285ms)
-				TypeCache.ScanAssembly (264ms)
-			ScanForSourceGeneratedMonoScriptInfo (27ms)
-			ResolveRequiredComponents (10ms)
-	FinalizeReload (1756ms)
+		AnalyzeDomain (206ms)
+			TypeCache.Refresh (185ms)
+				TypeCache.ScanAssembly (169ms)
+			ScanForSourceGeneratedMonoScriptInfo (16ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (633ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1408ms)
+		SetupLoadedEditorAssemblies (488ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (35ms)
-			SetLoadedEditorAssemblies (22ms)
+			InitializePlatformSupportModulesInManaged (14ms)
+			SetLoadedEditorAssemblies (5ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (301ms)
-			ProcessInitializeOnLoadAttributes (994ms)
-			ProcessInitializeOnLoadMethodAttributes (40ms)
-			AfterProcessingInitializeOnLoad (16ms)
+			BeforeProcessingInitializeOnLoad (90ms)
+			ProcessInitializeOnLoadAttributes (347ms)
+			ProcessInitializeOnLoadMethodAttributes (18ms)
+			AfterProcessingInitializeOnLoad (15ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (14ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.12 seconds
-Refreshing native plugins compatible for Editor in 14.97 ms, found 4 plugins.
+		AwakeInstancesAfterBackupRestoration (10ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.08 seconds
+Refreshing native plugins compatible for Editor in 6.15 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
+<<<<<<< HEAD
 Unloading 3586 Unused Serialized files (Serialized files now loaded: 0)
 Unloading 43 unused Assets / (61.7 KB). Loaded Objects now: 4055.
 Memory consumption went from 148.7 MB to 148.7 MB.
 Total: 6.659600 ms (FindLiveObjects: 0.440500 ms CreateObjectMapping: 0.414600 ms MarkObjects: 5.613500 ms  DeleteObjects: 0.189100 ms)
 >>>>>>> TesteR
+=======
+Unloading 3968 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 50 unused Assets / (62.4 KB). Loaded Objects now: 4439.
+Memory consumption went from 156.8 MB to 156.7 MB.
+Total: 4.661600 ms (FindLiveObjects: 0.486500 ms CreateObjectMapping: 0.117600 ms MarkObjects: 3.919200 ms  DeleteObjects: 0.136900 ms)
+>>>>>>> TesteR
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
   custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
   custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
   custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
@@ -288,6 +356,7 @@ AssetImportParameters requested are different than current active one (requested
   custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
   custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
   custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+<<<<<<< HEAD
 ========================================================================
 Received Import Request.
 <<<<<<< HEAD
@@ -1841,4 +1910,6 @@ TcpMessagingSession - receive error: operation aborted. errorcode: 995, details:
 AssetImportWorker is now disconnected from the server
 Process exiting
 Exiting without the bug reporter. Application will terminate with return code 0
+>>>>>>> TesteR
+=======
 >>>>>>> TesteR

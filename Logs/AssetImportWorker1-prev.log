@@ -16,11 +16,15 @@ C:/Users/Rafael/Documents/GitHub/USCS_PROJECT--Red-Mellow-
 Logs/AssetImportWorker1.log
 -srvPort
 <<<<<<< HEAD
+<<<<<<< HEAD
 58644
 Successfully changed project path to: C:/Users/lorenzzo.accioly_usc/USCS_PROJECT
 C:/Users/lorenzzo.accioly_usc/USCS_PROJECT
 =======
 64218
+=======
+49643
+>>>>>>> TesteR
 Successfully changed project path to: C:/Users/Rafael/Documents/GitHub/USCS_PROJECT--Red-Mellow-
 C:/Users/Rafael/Documents/GitHub/USCS_PROJECT--Red-Mellow-
 >>>>>>> TesteR
@@ -56,6 +60,7 @@ C:/Users/Rafael/Documents/GitHub/USCS_PROJECT--Red-Mellow-
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
 <<<<<<< HEAD
+<<<<<<< HEAD
 Player connection [21888] Host "[IP] 10.200.50.34 [Port] 0 [Flags] 2 [Guid] 1284382446 [EditorId] 1284382446 [Version] 1048832 [Id] WindowsEditor(7,LAB-B1-19) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
 
 Player connection [21888] Host "[IP] 10.200.50.34 [Port] 0 [Flags] 2 [Guid] 1284382446 [EditorId] 1284382446 [Version] 1048832 [Id] WindowsEditor(7,LAB-B1-19) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
@@ -64,11 +69,18 @@ Player connection [21888] Host "[IP] 10.200.50.34 [Port] 0 [Flags] 2 [Guid] 1284
 Refreshing native plugins compatible for Editor in 17.95 ms, found 4 plugins.
 =======
 Player connection [13044] Host "[IP] 192.168.0.11 [Port] 0 [Flags] 2 [Guid] 2393004790 [EditorId] 2393004790 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-S3A36M95) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+=======
+Player connection [11516] Host "[IP] 192.168.0.11 [Port] 0 [Flags] 2 [Guid] 2215320422 [EditorId] 2215320422 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-S3A36M95) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+>>>>>>> TesteR
 
-Player connection [13044] Host "[IP] 192.168.0.11 [Port] 0 [Flags] 2 [Guid] 2393004790 [EditorId] 2393004790 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-S3A36M95) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [11516] Host "[IP] 192.168.0.11 [Port] 0 [Flags] 2 [Guid] 2215320422 [EditorId] 2215320422 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-S3A36M95) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
 
 [Physics::Module] Initialized MultithreadedJobDispatcher with 3 workers.
+<<<<<<< HEAD
 Refreshing native plugins compatible for Editor in 498.21 ms, found 4 plugins.
+>>>>>>> TesteR
+=======
+Refreshing native plugins compatible for Editor in 36.54 ms, found 4 plugins.
 >>>>>>> TesteR
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2022.3.22f1 (887be4894c44)
@@ -85,6 +97,7 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/MonoBleedingEdge/etc'
+<<<<<<< HEAD
 <<<<<<< HEAD
 Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56904
 =======
@@ -111,10 +124,24 @@ Domain Reload Profiling: 660ms
 Domain Reload Profiling: 3510ms
 	BeginReloadAssembly (1475ms)
 >>>>>>> TesteR
+=======
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56340
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.017472 seconds.
+- Loaded All Assemblies, in  0.806 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.563 seconds
+Domain Reload Profiling: 1368ms
+	BeginReloadAssembly (315ms)
+>>>>>>> TesteR
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
+<<<<<<< HEAD
 		CreateAndSetChildDomain (1ms)
 <<<<<<< HEAD
 	RebuildCommonClasses (33ms)
@@ -135,18 +162,31 @@ Domain Reload Profiling: 3510ms
 	initialDomainReloadingComplete (192ms)
 	LoadAllAssembliesAndSetupDomain (774ms)
 		LoadAssemblies (1458ms)
+=======
+		CreateAndSetChildDomain (2ms)
+	RebuildCommonClasses (111ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (114ms)
+	LoadAllAssembliesAndSetupDomain (231ms)
+		LoadAssemblies (309ms)
+>>>>>>> TesteR
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (771ms)
-			TypeCache.Refresh (768ms)
-				TypeCache.ScanAssembly (733ms)
-			ScanForSourceGeneratedMonoScriptInfo (1ms)
+		AnalyzeDomain (227ms)
+			TypeCache.Refresh (226ms)
+				TypeCache.ScanAssembly (207ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
 			ResolveRequiredComponents (1ms)
+<<<<<<< HEAD
 	FinalizeReload (923ms)
+>>>>>>> TesteR
+=======
+	FinalizeReload (565ms)
 >>>>>>> TesteR
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (788ms)
+		SetupLoadedEditorAssemblies (444ms)
 			LogAssemblyErrors (0ms)
+<<<<<<< HEAD
 <<<<<<< HEAD
 			InitializePlatformSupportModulesInManaged (17ms)
 			SetLoadedEditorAssemblies (5ms)
@@ -162,13 +202,22 @@ Domain Reload Profiling: 3510ms
 			ProcessInitializeOnLoadAttributes (423ms)
 			ProcessInitializeOnLoadMethodAttributes (281ms)
 >>>>>>> TesteR
+=======
+			InitializePlatformSupportModulesInManaged (22ms)
+			SetLoadedEditorAssemblies (16ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (6ms)
+			ProcessInitializeOnLoadAttributes (280ms)
+			ProcessInitializeOnLoadMethodAttributes (119ms)
+>>>>>>> TesteR
 			AfterProcessingInitializeOnLoad (0ms)
-			EditorAssembliesLoaded (1ms)
+			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (0ms)
 ========================================================================
 Worker process is ready to serve import requests
 Begin MonoManager ReloadAssembly
+<<<<<<< HEAD
 <<<<<<< HEAD
 - Loaded All Assemblies, in  0.961 seconds
 Refreshing native plugins compatible for Editor in 9.82 ms, found 4 plugins.
@@ -187,10 +236,20 @@ Domain Reload Profiling: 1610ms
 Domain Reload Profiling: 111629ms
 	BeginReloadAssembly (1566ms)
 >>>>>>> TesteR
+=======
+- Loaded All Assemblies, in  1.600 seconds
+Refreshing native plugins compatible for Editor in 8.34 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.755 seconds
+Domain Reload Profiling: 3350ms
+	BeginReloadAssembly (512ms)
+>>>>>>> TesteR
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (16ms)
+		DisableScriptedObjects (27ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
+<<<<<<< HEAD
 <<<<<<< HEAD
 		CreateAndSetChildDomain (29ms)
 	RebuildCommonClasses (38ms)
@@ -236,35 +295,42 @@ AssetImportParameters requested are different than current active one (requested
 	initialDomainReloadingComplete (258ms)
 	LoadAllAssembliesAndSetupDomain (43106ms)
 		LoadAssemblies (28982ms)
+=======
+		CreateAndSetChildDomain (72ms)
+	RebuildCommonClasses (139ms)
+	RebuildNativeTypeToScriptingClass (27ms)
+	initialDomainReloadingComplete (87ms)
+	LoadAllAssembliesAndSetupDomain (829ms)
+		LoadAssemblies (773ms)
+>>>>>>> TesteR
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (12270ms)
-			TypeCache.Refresh (11310ms)
-				TypeCache.ScanAssembly (4913ms)
-			ScanForSourceGeneratedMonoScriptInfo (939ms)
-			ResolveRequiredComponents (16ms)
-	FinalizeReload (66586ms)
+		AnalyzeDomain (324ms)
+			TypeCache.Refresh (285ms)
+				TypeCache.ScanAssembly (264ms)
+			ScanForSourceGeneratedMonoScriptInfo (27ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1756ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (56509ms)
+		SetupLoadedEditorAssemblies (1408ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (559ms)
-			SetLoadedEditorAssemblies (1703ms)
+			InitializePlatformSupportModulesInManaged (35ms)
+			SetLoadedEditorAssemblies (22ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (779ms)
-			ProcessInitializeOnLoadAttributes (51260ms)
-			ProcessInitializeOnLoadMethodAttributes (526ms)
-			AfterProcessingInitializeOnLoad (1663ms)
-			EditorAssembliesLoaded (19ms)
+			BeforeProcessingInitializeOnLoad (301ms)
+			ProcessInitializeOnLoadAttributes (994ms)
+			ProcessInitializeOnLoadMethodAttributes (40ms)
+			AfterProcessingInitializeOnLoad (16ms)
+			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (1129ms)
-Failed to get ipc connection from UnityShaderCompiler.exe shader compiler! Error code 0x80000008 (Timed out). C:/Program Files/Unity/Hub/Editor/2022.3.22f1/Editor/Data/Tools/UnityShaderCompiler.exe
-Launched and connected shader compiler UnityShaderCompiler.exe after 3.06 seconds
-Refreshing native plugins compatible for Editor in 1096.26 ms, found 4 plugins.
+		AwakeInstancesAfterBackupRestoration (14ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.12 seconds
+Refreshing native plugins compatible for Editor in 14.97 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 3586 Unused Serialized files (Serialized files now loaded: 0)
 Unloading 43 unused Assets / (61.7 KB). Loaded Objects now: 4055.
-Memory consumption went from 148.5 MB to 148.4 MB.
-Total: 528.647100 ms (FindLiveObjects: 62.885300 ms CreateObjectMapping: 0.553500 ms MarkObjects: 447.854200 ms  DeleteObjects: 17.352000 ms)
+Memory consumption went from 148.7 MB to 148.7 MB.
+Total: 6.659600 ms (FindLiveObjects: 0.440500 ms CreateObjectMapping: 0.414600 ms MarkObjects: 5.613500 ms  DeleteObjects: 0.189100 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
@@ -285,227 +351,336 @@ AssetImportParameters requested are different than current active one (requested
 =======
 ========================================================================
 Received Import Request.
-  Time since last request: 1348844.496448 seconds.
-  path: Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Hole_4x-025x3.prefab
-  artifactKey: Guid(6675ed1c9d619b04d8264d04b7a6895c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Hole_4x-025x3.prefab using Guid(6675ed1c9d619b04d8264d04b7a6895c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cd0d66d13850c34db8d2837fe0af7b00') in 18.322748 seconds
+  Time since last request: 1355990.481407 seconds.
+  path: Assets/Input
+  artifactKey: Guid(4bb962a2646bbf44aa56ab6595450c20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Input using Guid(4bb962a2646bbf44aa56ab6595450c20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9fff865ae81e5491f03148b2e588265d') in 0.004048 seconds
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.368 seconds
+Refreshing native plugins compatible for Editor in 13.61 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.172 seconds
+Domain Reload Profiling: 3531ms
+	BeginReloadAssembly (520ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (14ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (117ms)
+	RebuildCommonClasses (89ms)
+	RebuildNativeTypeToScriptingClass (29ms)
+	initialDomainReloadingComplete (68ms)
+	LoadAllAssembliesAndSetupDomain (653ms)
+		LoadAssemblies (804ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (168ms)
+			TypeCache.Refresh (126ms)
+				TypeCache.ScanAssembly (112ms)
+			ScanForSourceGeneratedMonoScriptInfo (27ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (2173ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (710ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (13ms)
+			SetLoadedEditorAssemblies (6ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (96ms)
+			ProcessInitializeOnLoadAttributes (545ms)
+			ProcessInitializeOnLoadMethodAttributes (38ms)
+			AfterProcessingInitializeOnLoad (13ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (14ms)
+Refreshing native plugins compatible for Editor in 10.36 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3945 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 35 unused Assets / (35.8 KB). Loaded Objects now: 4439.
+Memory consumption went from 153.8 MB to 153.8 MB.
+Total: 3.760900 ms (FindLiveObjects: 0.348500 ms CreateObjectMapping: 0.357100 ms MarkObjects: 2.987100 ms  DeleteObjects: 0.066600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.227 seconds
+Refreshing native plugins compatible for Editor in 16.25 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  9.507 seconds
+Domain Reload Profiling: 10725ms
+	BeginReloadAssembly (368ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (72ms)
+	RebuildCommonClasses (89ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (80ms)
+	LoadAllAssembliesAndSetupDomain (660ms)
+		LoadAssemblies (820ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (76ms)
+			TypeCache.Refresh (23ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (27ms)
+			ResolveRequiredComponents (20ms)
+	FinalizeReload (9508ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (5732ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (20ms)
+			SetLoadedEditorAssemblies (13ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (213ms)
+			ProcessInitializeOnLoadAttributes (4884ms)
+			ProcessInitializeOnLoadMethodAttributes (585ms)
+			AfterProcessingInitializeOnLoad (17ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (16ms)
+Refreshing native plugins compatible for Editor in 23.86 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3947 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 35 unused Assets / (35.8 KB). Loaded Objects now: 4444.
+Memory consumption went from 155.9 MB to 155.9 MB.
+Total: 8.844000 ms (FindLiveObjects: 0.882500 ms CreateObjectMapping: 0.539300 ms MarkObjects: 7.244700 ms  DeleteObjects: 0.175800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/Blockout/Prefabs/Blocks Basic/Block_Corner_T1_1x025x1.prefab
-  artifactKey: Guid(52f27cbc20955ed4cb5da8227fe58089) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_Corner_T1_1x025x1.prefab using Guid(52f27cbc20955ed4cb5da8227fe58089) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '88e7afbfa8f14cbf1a709fb9e2b01b67') in 8.129667 seconds
+  Time since last request: 3024.602496 seconds.
+  path: Assets/Scripts/PlayerInputReader.cs
+  artifactKey: Guid(9c500c749c4e3464fb67509e05be1efa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/PlayerInputReader.cs using Guid(9c500c749c4e3464fb67509e05be1efa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '03972dabc575afc6c60a57ff392625b1') in 0.004733 seconds
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  9.577 seconds
+Refreshing native plugins compatible for Editor in 25.89 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in 97.911 seconds
+Domain Reload Profiling: 107477ms
+	BeginReloadAssembly (4286ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (57ms)
+	RebuildCommonClasses (699ms)
+	RebuildNativeTypeToScriptingClass (61ms)
+	initialDomainReloadingComplete (101ms)
+	LoadAllAssembliesAndSetupDomain (4417ms)
+		LoadAssemblies (8440ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (128ms)
+			TypeCache.Refresh (36ms)
+				TypeCache.ScanAssembly (5ms)
+			ScanForSourceGeneratedMonoScriptInfo (51ms)
+			ResolveRequiredComponents (37ms)
+	FinalizeReload (97913ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1457ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (25ms)
+			SetLoadedEditorAssemblies (10ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (220ms)
+			ProcessInitializeOnLoadAttributes (1124ms)
+			ProcessInitializeOnLoadMethodAttributes (56ms)
+			AfterProcessingInitializeOnLoad (20ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (22ms)
+Refreshing native plugins compatible for Editor in 13.13 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3946 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 35 unused Assets / (35.9 KB). Loaded Objects now: 4448.
+Memory consumption went from 157.5 MB to 157.5 MB.
+Total: 192.789500 ms (FindLiveObjects: 32.293900 ms CreateObjectMapping: 0.786100 ms MarkObjects: 159.306500 ms  DeleteObjects: 0.398400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  3.713 seconds
+Refreshing native plugins compatible for Editor in 16.65 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in 13.634 seconds
+Domain Reload Profiling: 17342ms
+	BeginReloadAssembly (1738ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (11ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (166ms)
+		CreateAndSetChildDomain (175ms)
+	RebuildCommonClasses (64ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (179ms)
+	LoadAllAssembliesAndSetupDomain (1705ms)
+		LoadAssemblies (2882ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (18ms)
+			TypeCache.Refresh (8ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (13635ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1115ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (15ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (131ms)
+			ProcessInitializeOnLoadAttributes (890ms)
+			ProcessInitializeOnLoadMethodAttributes (53ms)
+			AfterProcessingInitializeOnLoad (18ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (15ms)
+Refreshing native plugins compatible for Editor in 9.18 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3947 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 35 unused Assets / (35.8 KB). Loaded Objects now: 4452.
+Memory consumption went from 159.7 MB to 159.7 MB.
+Total: 6.182100 ms (FindLiveObjects: 1.188500 ms CreateObjectMapping: 0.788500 ms MarkObjects: 4.127400 ms  DeleteObjects: 0.075700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000030 seconds.
-  path: Assets/Blockout/Prefabs/Blocks Basic/Block_Pillar_T3_1x025x1.prefab
-  artifactKey: Guid(0dd47183bd3d9af46a7dbfa8d09b96c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_Pillar_T3_1x025x1.prefab using Guid(0dd47183bd3d9af46a7dbfa8d09b96c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd6b6ef16529505869fdfdb35d669cc59') in 1.319807 seconds
+  Time since last request: 1115.247220 seconds.
+  path: Assets/ImportedAssets/Blockout/Materials/Base_Blockout.mat
+  artifactKey: Guid(14b951b33d2eed44691f2c333e5118af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ImportedAssets/Blockout/Materials/Base_Blockout.mat using Guid(14b951b33d2eed44691f2c333e5118af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5fadebab6226cb8c33d0d5f8b0e97821') in 3.362410 seconds
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
+Number of asset objects unloaded after import = 2
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Walls bent/Block_Bend_05x1x4.prefab
-  artifactKey: Guid(c46eb19cc9242e746a5e47e2de3cf935) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Walls bent/Block_Bend_05x1x4.prefab using Guid(c46eb19cc9242e746a5e47e2de3cf935) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9105ab941fb2ecf1543c6a1dcbe4e281') in 4.215360 seconds
+  Time since last request: 0.000088 seconds.
+  path: Assets/ImportedAssets/Blockout/Materials/Custom_Blockout_Depth_Blend 1.mat
+  artifactKey: Guid(b2b3b125d382edc4cb2c8a0116298814) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ImportedAssets/Blockout/Materials/Custom_Blockout_Depth_Blend 1.mat using Guid(b2b3b125d382edc4cb2c8a0116298814) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a17f21972c46ccff552946c970767337') in 0.584619 seconds
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
+Number of asset objects unloaded after import = 1
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000058 seconds.
-  path: Assets/Blockout/Prefabs/Dynamic/Shipping_Container.prefab
-  artifactKey: Guid(788bf2b2b96572f4da161aa978d360c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Dynamic/Shipping_Container.prefab using Guid(788bf2b2b96572f4da161aa978d360c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f004a493716d887327185ba3f1090fa4') in 1.910505 seconds
+  Time since last request: 0.000107 seconds.
+  path: Assets/ImportedAssets/Blockout/Materials/Custom_Blockout_Depth_Blend.mat
+  artifactKey: Guid(ed9a73664064d02449abed261c3523c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ImportedAssets/Blockout/Materials/Custom_Blockout_Depth_Blend.mat using Guid(ed9a73664064d02449abed261c3523c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5e284b63579f6c2a3255908d0194277e') in 0.076244 seconds
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 39
+Number of asset objects unloaded after import = 1
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_T2_20x02x020.prefab
-  artifactKey: Guid(d39619485e4631747bda521f24df9d4b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Floor/Terrain Blocks/Ground_Plane_T2_20x02x020.prefab using Guid(d39619485e4631747bda521f24df9d4b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5627319430f037e4e20deb434123e50f') in 1.837555 seconds
+  Time since last request: 0.000021 seconds.
+  path: Assets/ImportedAssets/Blockout/Materials/Blockout_Blockout_Shader_Base.mat
+  artifactKey: Guid(669cad107df847d4586a80d32d17c04e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ImportedAssets/Blockout/Materials/Blockout_Blockout_Shader_Base.mat using Guid(669cad107df847d4586a80d32d17c04e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9281f794b93e3068fa91d69d1a9fe01c') in 0.046038 seconds
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/Blockout/Prefabs/Rocks/Rock_Med_T1_2x4x2.prefab
-  artifactKey: Guid(bdbc217b83b7b67488e76fbe6eb10a89) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Rocks/Rock_Med_T1_2x4x2.prefab using Guid(bdbc217b83b7b67488e76fbe6eb10a89) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5fd8b3aaa51498f55c7c9f3a302a2f54') in 3.611616 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Blockout/Prefabs/Blocks Basic/Block_Wall_Pillar_T4_1x025x1.prefab
-  artifactKey: Guid(650a1683252d04e4b84d2eae12c7d5bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_Wall_Pillar_T4_1x025x1.prefab using Guid(650a1683252d04e4b84d2eae12c7d5bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1919f92445b7be3dae3b2f3ac8de9fce') in 1.678426 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Pillars/Block_Wall_Pillar_T4_1x4x1.prefab
-  artifactKey: Guid(caad9d662761f9844b3a929387accb3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Pillars/Block_Wall_Pillar_T4_1x4x1.prefab using Guid(caad9d662761f9844b3a929387accb3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '96f30c7ce7932d5cddb6536284f4ec18') in 3.021678 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.000045 seconds.
-  path: Assets/Blockout/Prefabs/Blocks Basic/Block_Slope_1x1x1.prefab
-  artifactKey: Guid(540391c6168df5b408eadb1aaa3fabef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Blocks Basic/Block_Slope_1x1x1.prefab using Guid(540391c6168df5b408eadb1aaa3fabef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '51ccea04b17851c91014a9eb8224593d') in 2.584400 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Assets/Blockout/Prefabs/Walls/Windows & Doors/Wall_Window_T1_025x3x3.prefab
-  artifactKey: Guid(c67e1f7449119fb4b8277936c94c3f83) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Walls/Windows & Doors/Wall_Window_T1_025x3x3.prefab using Guid(c67e1f7449119fb4b8277936c94c3f83) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4c9beb06d428e77b768dbde66739dbb4') in 0.502602 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.027668 seconds.
-  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T3_1x1x1.prefab
-  artifactKey: Guid(f3235b5d151a70a4d8ff33ac63fa4624) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Corners/Block_Corner_T3_1x1x1.prefab using Guid(f3235b5d151a70a4d8ff33ac63fa4624) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5c5db3c1d24b881eb5fdd82271a83fc4') in 0.597259 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Pillars/Block_Wall_Pillar_T3_1x3x1.prefab
-  artifactKey: Guid(7d6c3a63dd67ccd428f94cabc77da3cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Pillars/Block_Wall_Pillar_T3_1x3x1.prefab using Guid(7d6c3a63dd67ccd428f94cabc77da3cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a22068bdc21a2eca581f346fe1193283') in 0.913737 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Alt/Block_Wall_Angle_05x1x2.prefab
-  artifactKey: Guid(86350af239552e54d8c34c997a8a5bc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Alt/Block_Wall_Angle_05x1x2.prefab using Guid(86350af239552e54d8c34c997a8a5bc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '323075165a2f9cbd96a2733917f20b73') in 1.976788 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.168610 seconds.
-  path: Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Cracked_T2_3x-025x2.prefab
-  artifactKey: Guid(c20f51a15feca54438b56121ec9e188e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Floor/Floors_Cracked/Floor_Cracked_T2_3x-025x2.prefab using Guid(c20f51a15feca54438b56121ec9e188e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c751c9156c6a1525a43f16f9b3dbd37d') in 0.935255 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.011014 seconds.
-  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Alt/Block_Wall_Inner_Circle_05x3x3.prefab
-  artifactKey: Guid(ec1d3f3ab648fd84f83fd3fc84fea063) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Alt/Block_Wall_Inner_Circle_05x3x3.prefab using Guid(ec1d3f3ab648fd84f83fd3fc84fea063) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9771fc639d4adc116639c79d164b67f0') in 0.575468 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.000032 seconds.
-  path: Assets/Blockout/Prefabs/Rocks/Rock_Small_T4_1x2x002.prefab
-  artifactKey: Guid(17346e1fff8e63441abf0fdb9a09f144) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Rocks/Rock_Small_T4_1x2x002.prefab using Guid(17346e1fff8e63441abf0fdb9a09f144) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f5d5105b608127c560634fb2e326af43') in 1.571863 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.000038 seconds.
-  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Wall_Pillar_Cap_T2_1x1x1.prefab
-  artifactKey: Guid(2dc24f2735460724c82b54d4c91f609f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Wall_Pillar_Cap_T2_1x1x1.prefab using Guid(2dc24f2735460724c82b54d4c91f609f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd1f364f6b88aff5fdf759c7cf4890128') in 1.079781 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Assets/Blockout/Prefabs/Pipes/Tube_Hole_Small_8x8x8.prefab
-  artifactKey: Guid(4fb8c09b7a5c6e542abe168335d80fca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Pipes/Tube_Hole_Small_8x8x8.prefab using Guid(4fb8c09b7a5c6e542abe168335d80fca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c4811417c941bcbf12b33bef5f68007b') in 1.088939 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.032308 seconds.
-  path: Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Box_2x1x2.prefab
-  artifactKey: Guid(850f2de0b3e7cf148b0749ca85ccec99) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Stairs & Slopes/Stairs_Box_2x1x2.prefab using Guid(850f2de0b3e7cf148b0749ca85ccec99) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '74c440f860168961cdda8e0d935b6e87') in 0.613066 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/Blockout/Prefabs/Dynamic/Wall_Box_With_Swing_Door_1.prefab
-  artifactKey: Guid(602a2ebc219966b4aa63c71f00fb29a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Dynamic/Wall_Box_With_Swing_Door_1.prefab using Guid(602a2ebc219966b4aa63c71f00fb29a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '34f94df5680db1d3ece203e3cce10687') in 0.483366 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 19
-========================================================================
-Received Import Request.
-  Time since last request: 0.000040 seconds.
-  path: Assets/Blockout/Prefabs/Walls/Walls Bend/Wall_Bend_025x2x1.prefab
-  artifactKey: Guid(a63c6de6a14d060459946a9712bb52ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Walls/Walls Bend/Wall_Bend_025x2x1.prefab using Guid(a63c6de6a14d060459946a9712bb52ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3ccc1e99bd0a9498344af254495c5dd8') in 0.589179 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Corner Inner/Block_Inner_Corner_T1_1x5x2.prefab
-  artifactKey: Guid(cf3a70d2f8a084d4f8e15a31fca0d7ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Corner Inner/Block_Inner_Corner_T1_1x5x2.prefab using Guid(cf3a70d2f8a084d4f8e15a31fca0d7ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a9a8f4e16312bcdd4a2fc8c273babd19') in 0.763473 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time since last request: 0.000061 seconds.
-  path: Assets/Blockout/Prefabs/Pipes/Pipe_Thick_TJunction_1x1x1.prefab
-  artifactKey: Guid(bca23b8e3c4db9a4dbbb9265cb0efd0d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Pipes/Pipe_Thick_TJunction_1x1x1.prefab using Guid(bca23b8e3c4db9a4dbbb9265cb0efd0d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '31da9ce86a624ea79711f4e71a2a73b8') in 0.849711 seconds
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
+Number of asset objects unloaded after import = 2
 ========================================================================
 Received Import Request.
   Time since last request: 0.000029 seconds.
-  path: Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Corner_Cap_T3_1x1x1.prefab
-  artifactKey: Guid(0f46885d266e27c44808b4470afd1d89) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Caps/Block_Corner_Cap_T3_1x1x1.prefab using Guid(0f46885d266e27c44808b4470afd1d89) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '226da20f13cace60b8207bda4fba843b') in 1.323664 seconds
+  path: Assets/ImportedAssets/Blockout/Materials/Water_2018.mat
+  artifactKey: Guid(b20dc838452dd344db3e1b82f6e4f067) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ImportedAssets/Blockout/Materials/Water_2018.mat using Guid(b20dc838452dd344db3e1b82f6e4f067) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5177d0c26e52cf2c5afc1c8b1b6cbb1e') in 6.105873 seconds
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
+Number of asset objects unloaded after import = 2
 ========================================================================
 Received Import Request.
-  Time since last request: 0.016314 seconds.
-  path: Assets/Blockout/Prefabs/Walls/Windows & Doors/Wall_Window_End_T1_025x3x2.prefab
-  artifactKey: Guid(7c81a4806a484de40ab10eb6068c1463) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Walls/Windows & Doors/Wall_Window_End_T1_025x3x2.prefab using Guid(7c81a4806a484de40ab10eb6068c1463) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6aad347f0de89e02cdd93c078f2c2c73') in 0.285244 seconds
+  Time since last request: 0.000233 seconds.
+  path: Assets/ImportedAssets/Blockout/Materials/New Material.mat
+  artifactKey: Guid(11bfeba00dc2ec64d8ce285429c94277) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ImportedAssets/Blockout/Materials/New Material.mat using Guid(11bfeba00dc2ec64d8ce285429c94277) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b962441710c81d6868104cb72182000a') in 3.017005 seconds
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
+Number of asset objects unloaded after import = 1
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Assets/Blockout/Prefabs/Abstract/Abstact_Floating_2x2x2.prefab
-  artifactKey: Guid(12e98960de9cd774783cbc1fff92d452) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Abstract/Abstact_Floating_2x2x2.prefab using Guid(12e98960de9cd774783cbc1fff92d452) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '78c45b8d05bb022b255f4cb9edd9b7a4') in 0.627199 seconds
+  Time since last request: 0.000413 seconds.
+  path: Assets/ImportedAssets/Blockout/Materials/Blockout_Particle_Mat.mat
+  artifactKey: Guid(24b6347162e437c4991c2242e00f94ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ImportedAssets/Blockout/Materials/Blockout_Particle_Mat.mat using Guid(24b6347162e437c4991c2242e00f94ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '886accce866e75907e66983defdc443e') in 0.400520 seconds
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
+Number of asset objects unloaded after import = 2
 ========================================================================
 Received Import Request.
-  Time since last request: 0.024275 seconds.
-  path: Assets/Blockout/Prefabs/Pipes/Tube_Bend_10x8x10.prefab
-  artifactKey: Guid(7f966a0570e42b64d88773c35c0750f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Blockout/Prefabs/Pipes/Tube_Bend_10x8x10.prefab using Guid(7f966a0570e42b64d88773c35c0750f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3e4782e0a0ebe097b47dde61590a7fce') in 0.594415 seconds
+  Time since last request: 0.000645 seconds.
+  path: Assets/ImportedAssets/Blockout/Materials/Editor_Trigger.mat
+  artifactKey: Guid(e4a8ec5590e527b43a8c1e7992510dbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ImportedAssets/Blockout/Materials/Editor_Trigger.mat using Guid(e4a8ec5590e527b43a8c1e7992510dbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '026f78740e925843093ba9361f0fe1cd') in 0.154022 seconds
 Number of updated asset objects reloaded before import = 0
+<<<<<<< HEAD
 Number of asset objects unloaded after import = 12
 ========================================================================
 Received Import Request.
@@ -1659,6 +1834,9 @@ Received Import Request.
 Start importing Assets/Blockout/Prefabs/Blocks Basic/Blocks Pillars/Block_Pillar_T1_1x2x1.prefab using Guid(cb3414d922a27e14892bbda22580af57) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '92e15c4a679789da81614728ee23aed7') in 0.261900 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 12
+>>>>>>> TesteR
+=======
+Number of asset objects unloaded after import = 2
 >>>>>>> TesteR
 Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
 TcpMessagingSession - receive error: operation aborted. errorcode: 995, details: A operação de E/S foi anulada devido a uma saída de thread ou a uma requisição de aplicativo.
