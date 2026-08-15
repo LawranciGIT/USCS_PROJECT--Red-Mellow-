@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-C:\Users\rafael.augusto_uscso\Documents\USCS_PROJECT--Red-Mellow-
-=======
-C:\Users\Rafael\Documents\GitHub\USCS_PROJECT--Red-Mellow-
->>>>>>> TesteR
+C:\Users\lorenzzo.accioly_usc\USCS_PROJECT
